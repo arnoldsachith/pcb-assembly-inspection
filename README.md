@@ -1,6 +1,6 @@
 # PCB Visual Task Factory
 
-**Team Vidyashilp_Tech_Explorers · Innodata AI Hackathon · Track 2 (Visual Task Factory)**
+**Team Vidyashilp_Tech_Explorers · Track 2**
 
 Code draws printed-circuit-board assemblies, builds real assembly faults into them, writes questions whose
 answers are known in advance, proves every answer again from the pixels, and then measures how well
