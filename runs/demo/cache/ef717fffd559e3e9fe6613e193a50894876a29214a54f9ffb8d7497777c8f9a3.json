@@ -1,0 +1,31 @@
+{
+ "status": "ok",
+ "reply": "```json\n{\n  \"defects\": [\n    {\"ref\": \"R4\", \"type\": \"extra_part\"},\n    {\"ref\": \"R6\", \"type\": \"extra_part\"},\n    {\"ref\": \"D2\", \"type\": \"reversed_polarity\"},\n    {\"ref\": \"C3\", \"type\": \"reversed_polarity\"}\n  ],\n  \"verdict\": \"FAIL\"\n}\n```",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.5-flash-lite",
+ "usage": {
+  "promptTokenCount": 1911,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 2006,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 831
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1080
+   }
+  ],
+  "serviceTier": "SERVICE_TIER_STANDARD"
+ },
+ "cost_usd": 0.000405,
+ "model": "gemini/gemini-3.5-flash-lite",
+ "with_images": true,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "mode": "batch",
+ "batch_job": "batches/8w00940uswlw10v0v21a0npxtpcdktinyvs5"
+}

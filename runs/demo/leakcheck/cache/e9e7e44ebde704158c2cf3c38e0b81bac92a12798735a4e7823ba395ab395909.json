@@ -1,0 +1,26 @@
+{
+ "model": "gemini/gemini-3.1-flash-lite",
+ "status": "ok",
+ "reply": "Please provide the image you are referring to. Once you upload the photo, I will be able to analyze the PCB and provide the JSON object as requested.",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.1-flash-lite",
+ "usage": {
+  "promptTokenCount": 215,
+  "candidatesTokenCount": 31,
+  "totalTokenCount": 246,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 215
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "cost_usd": 0.0001,
+ "seconds": 0.8,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "with_images": false
+}

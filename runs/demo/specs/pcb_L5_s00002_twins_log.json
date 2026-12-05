@@ -1,0 +1,8 @@
+{
+ "board": "pcb_L5_s00002",
+ "twins": {
+  "A": "add R6 extra_part",
+  "B": "style green_enig -> red_hasl",
+  "C": "glare over R15"
+ }
+}

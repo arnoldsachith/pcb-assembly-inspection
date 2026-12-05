@@ -1,0 +1,1294 @@
+{
+ "uploads": {
+  "images/pcb_L1_s00001_ins.png": {
+   "name": "files/iao2mpox4a4n",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/iao2mpox4a4n",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00001_ref.png": {
+   "name": "files/1fe6gnuviw3d",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/1fe6gnuviw3d",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00001_twA_ins.png": {
+   "name": "files/9b70x7yfwv93",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/9b70x7yfwv93",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00001_twB_ins.png": {
+   "name": "files/fhneaahuyaa6",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/fhneaahuyaa6",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00001_twB_ref.png": {
+   "name": "files/op9puuuqivlm",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/op9puuuqivlm",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00001_twC_ins.png": {
+   "name": "files/0hzu7l7ffjks",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/0hzu7l7ffjks",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00002_ins.png": {
+   "name": "files/0znbngwukjp3",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/0znbngwukjp3",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00002_ref.png": {
+   "name": "files/30vhd3voxnk5",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/30vhd3voxnk5",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00002_twA_ins.png": {
+   "name": "files/iuwnli7c2lou",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/iuwnli7c2lou",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00002_twB_ins.png": {
+   "name": "files/c735sx0eo3io",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/c735sx0eo3io",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00002_twB_ref.png": {
+   "name": "files/7j9rj94h3ncc",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/7j9rj94h3ncc",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00002_twC_ins.png": {
+   "name": "files/dug51y0wz9w3",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/dug51y0wz9w3",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00003_ins.png": {
+   "name": "files/qj69kfb1icqo",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/qj69kfb1icqo",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00003_ref.png": {
+   "name": "files/23lba6kpoyeq",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/23lba6kpoyeq",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00003_twA_ins.png": {
+   "name": "files/v5al69bqiyb5",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/v5al69bqiyb5",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00003_twB_ins.png": {
+   "name": "files/w3giw2wy6of7",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/w3giw2wy6of7",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00003_twB_ref.png": {
+   "name": "files/4rftd5klwddn",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/4rftd5klwddn",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00003_twC_ins.png": {
+   "name": "files/qkfbqcsitspv",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/qkfbqcsitspv",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00004_ins.png": {
+   "name": "files/trxrdp5z8f2y",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/trxrdp5z8f2y",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00004_ref.png": {
+   "name": "files/9wn3j08j7w9t",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/9wn3j08j7w9t",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00004_twA_ins.png": {
+   "name": "files/s3rhu8bu3661",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/s3rhu8bu3661",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00004_twB_ins.png": {
+   "name": "files/dr4yo83odh0a",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/dr4yo83odh0a",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00004_twB_ref.png": {
+   "name": "files/aj5zrl008s94",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/aj5zrl008s94",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L1_s00004_twC_ins.png": {
+   "name": "files/23g8n7my2072",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/23g8n7my2072",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00001_ins.png": {
+   "name": "files/3df3mckoxey2",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/3df3mckoxey2",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00001_ref.png": {
+   "name": "files/6r5g91p913zq",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/6r5g91p913zq",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00001_twA_ins.png": {
+   "name": "files/t2z7gpx3r1ei",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/t2z7gpx3r1ei",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00001_twB_ins.png": {
+   "name": "files/bott2yixphzq",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/bott2yixphzq",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00001_twB_ref.png": {
+   "name": "files/q5w9nyq7uat5",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/q5w9nyq7uat5",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00001_twC_ins.png": {
+   "name": "files/a9fuos0wvnkp",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/a9fuos0wvnkp",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00002_ins.png": {
+   "name": "files/d336j8baw1q5",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/d336j8baw1q5",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00002_ref.png": {
+   "name": "files/or6jt7j8bvua",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/or6jt7j8bvua",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00002_twA_ins.png": {
+   "name": "files/iowojqcfquy7",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/iowojqcfquy7",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00002_twB_ins.png": {
+   "name": "files/h7mox245vwfo",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/h7mox245vwfo",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00002_twB_ref.png": {
+   "name": "files/217xn8mmgrg7",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/217xn8mmgrg7",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00002_twC_ins.png": {
+   "name": "files/nqv5bjh8b51l",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/nqv5bjh8b51l",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00003_ins.png": {
+   "name": "files/jf0zo2vnglrq",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/jf0zo2vnglrq",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00003_ref.png": {
+   "name": "files/bzxwjcxr8urr",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/bzxwjcxr8urr",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00003_twA_ins.png": {
+   "name": "files/jfzkbtp72n9q",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/jfzkbtp72n9q",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00003_twB_ins.png": {
+   "name": "files/x24l20qka9bd",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/x24l20qka9bd",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00003_twB_ref.png": {
+   "name": "files/xjl3nxuoxyrv",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/xjl3nxuoxyrv",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00003_twC_ins.png": {
+   "name": "files/9j9vplzq2odo",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/9j9vplzq2odo",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00004_ins.png": {
+   "name": "files/irh45blva5pi",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/irh45blva5pi",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00004_ref.png": {
+   "name": "files/d2ckz3c8x06x",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/d2ckz3c8x06x",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00004_twA_ins.png": {
+   "name": "files/za58fignzcbo",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/za58fignzcbo",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00004_twB_ins.png": {
+   "name": "files/nr9j2nambbnd",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/nr9j2nambbnd",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00004_twB_ref.png": {
+   "name": "files/rcl2xx0e51gq",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/rcl2xx0e51gq",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L2_s00004_twC_ins.png": {
+   "name": "files/8agsrbwe2dif",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/8agsrbwe2dif",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00001_ins.png": {
+   "name": "files/kgd7z9gfng7a",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/kgd7z9gfng7a",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00001_ref.png": {
+   "name": "files/iuhdtwchlbee",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/iuhdtwchlbee",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00001_twA_ins.png": {
+   "name": "files/skekpuo3dv62",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/skekpuo3dv62",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00001_twB_ins.png": {
+   "name": "files/88o20mxfklx6",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/88o20mxfklx6",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00001_twB_ref.png": {
+   "name": "files/4jn42bwbnlcb",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/4jn42bwbnlcb",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00001_twC_ins.png": {
+   "name": "files/8h0u0s7o8l9g",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/8h0u0s7o8l9g",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00002_ins.png": {
+   "name": "files/3nxo0x41ua4v",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/3nxo0x41ua4v",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00002_ref.png": {
+   "name": "files/085euj6oogtu",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/085euj6oogtu",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00002_twA_ins.png": {
+   "name": "files/ruf8d27j7rcp",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/ruf8d27j7rcp",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00002_twC_ins.png": {
+   "name": "files/165kbgg62exh",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/165kbgg62exh",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00003_ins.png": {
+   "name": "files/oppkzyz7ubme",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/oppkzyz7ubme",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00003_ref.png": {
+   "name": "files/qum2rxxtn8po",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/qum2rxxtn8po",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00003_twA_ins.png": {
+   "name": "files/cgo1xvgio2bh",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/cgo1xvgio2bh",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00003_twB_ins.png": {
+   "name": "files/iojgmiutlhqa",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/iojgmiutlhqa",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00003_twB_ref.png": {
+   "name": "files/i7ax1xly3xrg",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/i7ax1xly3xrg",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00003_twC_ins.png": {
+   "name": "files/lonvbx42jnvz",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/lonvbx42jnvz",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00004_ins.png": {
+   "name": "files/vulmme4gsom3",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/vulmme4gsom3",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00004_ref.png": {
+   "name": "files/hotx3rhpve23",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/hotx3rhpve23",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00004_twA_ins.png": {
+   "name": "files/iz9ssw97vx76",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/iz9ssw97vx76",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00004_twB_ins.png": {
+   "name": "files/o02odto28mzv",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/o02odto28mzv",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00004_twB_ref.png": {
+   "name": "files/c82p7v9k351f",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/c82p7v9k351f",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L3_s00004_twC_ins.png": {
+   "name": "files/arttkz36fela",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/arttkz36fela",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00001_ins.png": {
+   "name": "files/dpeyhxod4lr6",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/dpeyhxod4lr6",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00001_ref.png": {
+   "name": "files/gpi6ib11b61q",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/gpi6ib11b61q",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00001_twA_ins.png": {
+   "name": "files/hhwa5tphkkpn",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/hhwa5tphkkpn",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00001_twB_ins.png": {
+   "name": "files/03v3ynmj0l97",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/03v3ynmj0l97",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00001_twB_ref.png": {
+   "name": "files/kc9oqmvwo1yo",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/kc9oqmvwo1yo",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00001_twC_ins.png": {
+   "name": "files/ag78ytbjykbt",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/ag78ytbjykbt",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00002_ins.png": {
+   "name": "files/39e54iwnz43i",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/39e54iwnz43i",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00002_ref.png": {
+   "name": "files/n5pgr3alzpab",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/n5pgr3alzpab",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00002_twA_ins.png": {
+   "name": "files/0eu3ppl9lc99",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/0eu3ppl9lc99",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00002_twB_ins.png": {
+   "name": "files/cip8o8p6o6r7",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/cip8o8p6o6r7",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00002_twB_ref.png": {
+   "name": "files/gac0rt0myok7",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/gac0rt0myok7",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00002_twC_ins.png": {
+   "name": "files/gbmr296kmg86",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/gbmr296kmg86",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00003_ins.png": {
+   "name": "files/drzdfh9rxqnc",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/drzdfh9rxqnc",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00003_ref.png": {
+   "name": "files/4dycc9zh4bf0",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/4dycc9zh4bf0",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00003_twA_ins.png": {
+   "name": "files/cyyxw5gz5sq5",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/cyyxw5gz5sq5",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00003_twB_ins.png": {
+   "name": "files/q71hjtc2605y",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/q71hjtc2605y",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00003_twB_ref.png": {
+   "name": "files/y2eow7ihjf6l",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/y2eow7ihjf6l",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00003_twC_ins.png": {
+   "name": "files/5rgtem1om6aj",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/5rgtem1om6aj",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00004_ins.png": {
+   "name": "files/0soafdl2btn5",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/0soafdl2btn5",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00004_ref.png": {
+   "name": "files/xz87wkg73c62",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/xz87wkg73c62",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00004_twA_ins.png": {
+   "name": "files/lo847krqeij2",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/lo847krqeij2",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00004_twB_ins.png": {
+   "name": "files/3f2shaokwv4c",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/3f2shaokwv4c",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00004_twB_ref.png": {
+   "name": "files/1rmgf2gk0qua",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/1rmgf2gk0qua",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L4_s00004_twC_ins.png": {
+   "name": "files/evxczqeqgreh",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/evxczqeqgreh",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00001_ins.png": {
+   "name": "files/jzxwotwgnor9",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/jzxwotwgnor9",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00001_twA_ins.png": {
+   "name": "files/8of5wt9ln50d",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/8of5wt9ln50d",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00001_twB_ins.png": {
+   "name": "files/uj5w3bamkgrm",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/uj5w3bamkgrm",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00001_twC_ins.png": {
+   "name": "files/6m0xjbr9iby4",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/6m0xjbr9iby4",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00002_ins.png": {
+   "name": "files/8gnsc2ie6c0w",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/8gnsc2ie6c0w",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00002_twA_ins.png": {
+   "name": "files/47zgj4pmi8kr",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/47zgj4pmi8kr",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00002_twB_ins.png": {
+   "name": "files/x5htk334e3hk",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/x5htk334e3hk",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00002_twC_ins.png": {
+   "name": "files/u8ps9x3xfh60",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/u8ps9x3xfh60",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00003_ins.png": {
+   "name": "files/26y1yyk4csry",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/26y1yyk4csry",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00003_twA_ins.png": {
+   "name": "files/c6f1pcbrdl37",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/c6f1pcbrdl37",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00003_twB_ins.png": {
+   "name": "files/btpcdfdgmuxr",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/btpcdfdgmuxr",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00003_twC_ins.png": {
+   "name": "files/s03xyrlxaa1b",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/s03xyrlxaa1b",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00004_ins.png": {
+   "name": "files/6akdp1oqo9mg",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/6akdp1oqo9mg",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00004_twA_ins.png": {
+   "name": "files/z0yi0w1515ay",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/z0yi0w1515ay",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00004_twB_ins.png": {
+   "name": "files/1miz8ckkqwoo",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/1miz8ckkqwoo",
+   "t": 1796185107.5154774
+  },
+  "images/pcb_L5_s00004_twC_ins.png": {
+   "name": "files/k7u4vd36x4s2",
+   "uri": "https://generativelanguage.googleapis.com/v1beta/files/k7u4vd36x4s2",
+   "t": 1796185107.5154774
+  }
+ },
+ "jobs": {
+  "gemini/gemini-3.5-flash-lite": {
+   "job": "batches/8w00940uswlw10v0v21a0npxtpcdktinyvs5",
+   "submitted": "2026-12-02 09:57:32",
+   "n": 214,
+   "input_file": "files/yqz5242r69jx",
+   "keys": {
+    "dd4e0edf8aff6919e7dc37fc3b2e0da10358b9dcf0c0048938b34799b35f2569": "pcb_L1_s00001_defect_list",
+    "551b1b5e59b4094c8f6ba58cde284a10e85a727f64e4596256de73b930a0c7fe": "pcb_L1_s00001_polarity_marks",
+    "3518a02411d27f2a420b154e95bf545dac04ad94e529465cf0ad430df6d52ae3": "pcb_L1_s00001_resistor_marking_R1",
+    "4b4113570882dcd39edbc09e684a546b2677a54670b138e812e9cf4a4e0dba6a": "pcb_L1_s00001_empty_footprints",
+    "40897c0bd4c52516b5305dd3347c8a3d49b35310e2c22c21ec42b7c92603b7d2": "pcb_L1_s00001_twA_defect_list",
+    "ba6cdd75fba2958b63aa4d48d472cd3533ccb8c18687e810db10038c755511a2": "pcb_L1_s00001_twA_polarity_marks",
+    "b29826a771e976bf173677aa0c53df7a740aa30af69afedf8172ebbc10585b17": "pcb_L1_s00001_twB_defect_list",
+    "9ba9956ecc2f385740f68d4aa51547560927b849581d7d55d52d8d765ec943cf": "pcb_L1_s00001_twB_polarity_marks",
+    "2fd01129e1e173d34e4e132b4df5fa791d4e7f3b13dc3364515db718778d8317": "pcb_L1_s00001_twB_resistor_marking_R1",
+    "6a9c8a24e5742e4df8f4327e3c1cbab0e8b9c006767bb632504d779ed2ca4b8e": "pcb_L1_s00001_twB_empty_footprints",
+    "b324359a2d6dc175e18ff723b3154e44416c3253c71665a580ae81193df1d08e": "pcb_L1_s00001_twC_resistor_marking_R1",
+    "573081adb74558a9d2347ca38793045ae3624bc056ad659535a396aa72ad0c75": "pcb_L1_s00002_defect_list",
+    "46d8cac868b5dc4cb6dfb6dda1bcb6e0e94f38a27897b993403e03b39ae50435": "pcb_L1_s00002_polarity_marks",
+    "2909f8d375b68dd7b884f74c4bdcddc3cc5e69b3b5a5bb40289f35b264274a47": "pcb_L1_s00002_resistor_marking_R2",
+    "4f45ddbbad75f21097c74a3858dd1d157ee5fa6dfbcc3072ebe943d48768fa5e": "pcb_L1_s00002_empty_footprints",
+    "d9b18016364053385b211bd7d65f788bde0fb616de2191a3152e2ff39a8948d0": "pcb_L1_s00002_twA_defect_list",
+    "4c1c188a0c72178eb09f6bc62dd6ecb125c207e78d70665fcbeb3ad7ce4c4d57": "pcb_L1_s00002_twA_empty_footprints",
+    "d27149ba2a7a8f30a048b85dca160123f1705305f3e45005854a7c4738055872": "pcb_L1_s00002_twB_defect_list",
+    "3c768b109c660b7692cccd5a32233e4cac14b5d6193f8caa74c3524626df3fcc": "pcb_L1_s00002_twB_polarity_marks",
+    "fe3367186b8a6b0e24ffa98b27dc00205449133847ce1e7c1f921e6e88f01a88": "pcb_L1_s00002_twB_resistor_marking_R2",
+    "6796b5c4e2881d451971bfc07be72875828ee350cd2f1d5c4b3e8402105ff8f4": "pcb_L1_s00002_twB_empty_footprints",
+    "af9c91bcb9b518fbb50302192e65e8b457b149229f8675b32880e95b85a1220b": "pcb_L1_s00002_twC_resistor_marking_R2",
+    "0201ff2d5d7092413d42ee625edee290ea53a35119e0ce4ace679dde0c24d43a": "pcb_L1_s00003_defect_list",
+    "7a55d044cfbb6fd05a5a8f7461815609f0862a52e7d95a3dcaac92a120a59607": "pcb_L1_s00003_polarity_marks",
+    "60603fe29371be60d9ced330fb0d7e0a87e172c43fb881e9b8b90d666e948058": "pcb_L1_s00003_resistor_marking_R1",
+    "e04666d6f3d001c4f9ad4b857f7a6aec88e0a26e29686509c8c777a3fa9a9194": "pcb_L1_s00003_empty_footprints",
+    "f20ed29ceb404ce7e955580b4b2b3cecc70853dd5bffaa04ece6da9f0d4aec92": "pcb_L1_s00003_twA_defect_list",
+    "15b9181032423781fef020b15f2e3484c2d75cd3bd873a915cf91f01127a697c": "pcb_L1_s00003_twA_empty_footprints",
+    "f9a0edb29cf2b8102ffe8505edadc5553f9e46dcf1b6358bb23b7630c1318913": "pcb_L1_s00003_twB_defect_list",
+    "c821aa19724eb00dbaa14581c898b962a4533fbe726cf07fd1cf4fc57503bee3": "pcb_L1_s00003_twB_polarity_marks",
+    "65390751e9676b3822140d7170801048c575efa76a4fb99826234e737af2b7fb": "pcb_L1_s00003_twB_resistor_marking_R1",
+    "16d4a0b6948546deb3affa3a355992289d3233dd9f9e5b6043ac0346ac7186a2": "pcb_L1_s00003_twB_empty_footprints",
+    "c29981b661b363a399c22cc518c227a9f3f09f09aac7e844148b28dce23e882c": "pcb_L1_s00003_twC_resistor_marking_R1",
+    "e09222dfee274e4b56b2ba03ee2ce512816b94b3875733696db8833fb79d327b": "pcb_L1_s00004_defect_list",
+    "691c915021b9a337e498b0940bd2d33f181672425c0ca5261da96f738cd84f16": "pcb_L1_s00004_polarity_marks",
+    "150639643518e4b7060f2eb190520c3214fd57216bededa3d0413748ec4bfcc2": "pcb_L1_s00004_resistor_marking_R2",
+    "079c0264918fa003b92f0e1da588cc7e7cca6f4ceadece2f06576572afecdf39": "pcb_L1_s00004_empty_footprints",
+    "81802a9a03b5ee57bbed402cb3f96e40dd9223746de889b104642d638bb3bae4": "pcb_L1_s00004_twA_defect_list",
+    "2c09f05431746213ada1551dec5a81cecaa870a62b8b43111b44508f38e4aea0": "pcb_L1_s00004_twA_polarity_marks",
+    "db02c5758afb2eb37e05ccde1a598abd9c65dfa53bbb5bf2d34411942fc7607e": "pcb_L1_s00004_twB_defect_list",
+    "a4325c73940d697cca4af25eb0e00b97db676f50042dc7af58390f22173ace74": "pcb_L1_s00004_twB_polarity_marks",
+    "326c47b8eab97ca35aa7efd1a2934b910d54a4f93386f1dfdd73ff8d8dcbeafc": "pcb_L1_s00004_twB_resistor_marking_R2",
+    "1473384e02a2ab36e7a77f998da53def5182660d4f382978cb5d41120f10821e": "pcb_L1_s00004_twB_empty_footprints",
+    "20229abf3934776568393f11a77adc4f25d78b221a7045b5ed6986d5600b1d98": "pcb_L1_s00004_twC_resistor_marking_R2",
+    "393ddd82e7d0612d6a7aa6d5a4ac9d32e8f0a0a56adcd3fb9eaf630636d12d3a": "pcb_L2_s00001_defect_list",
+    "9f11d33a40c01ba9d61174e11b9c2e4eb5961d0803f1f113c99c46e0b7167f50": "pcb_L2_s00001_polarity_marks",
+    "fe7dd011d96bbcd86a291c99c51fbc0312a227d7788c41901cf5fec4db644331": "pcb_L2_s00001_resistor_marking_R1",
+    "25f5c6dffe18a650631ab91f34cb2745723ecbc88c1b22e42530de35363a9c61": "pcb_L2_s00001_empty_footprints",
+    "732645ac8d900ff7c3ce1c7c71417e8152d3acf8661fb1e17c7eb4b15f5fd69b": "pcb_L2_s00001_twA_defect_list",
+    "4a0520ceb81987b38fd5edbcca9aa47d5951984905a5b125d58a35dc43094352": "pcb_L2_s00001_twA_empty_footprints",
+    "ba3c390bb22f7ac7bc77f03cf4d891c1174b853bfaaacf21ddb22bd34ee5bedc": "pcb_L2_s00001_twB_defect_list",
+    "03b3c7d532a0e2edaba200539c5e396a7ad73f6fae48a0a7476bc414ee105842": "pcb_L2_s00001_twB_polarity_marks",
+    "46ad1dff7f54afadaf6ed46ccadab956b7949ce914270f02449a1a325004e4da": "pcb_L2_s00001_twB_resistor_marking_R1",
+    "d4de5a130a8832f641f73380670241f221a85395ea288ba3d3d356a056f2e7b8": "pcb_L2_s00001_twB_empty_footprints",
+    "73be057b54501051c29c913002ad407c8ad071f16e969f138f84903b153373d6": "pcb_L2_s00001_twC_resistor_marking_R1",
+    "d9862b744cca7558fdf9ed7354f47b08fb427afc8cd7f766c73e6181f6c2dbf2": "pcb_L2_s00002_defect_list",
+    "87e46b2067e29634fb759017f926eefff2d147d6b8bb7bc4fc3a70e29607623f": "pcb_L2_s00002_polarity_marks",
+    "f2c58b80ba5c7014acc7a796f3f8511504bfc20bcbf524264865064413984c90": "pcb_L2_s00002_resistor_marking_R2",
+    "77ce75528af3469018d8b32bbf55aab1e9f558967583498aa7488536f6930729": "pcb_L2_s00002_empty_footprints",
+    "9d1ada92924599e2ab375848fafd584a0a8e97832680139639b9aa2d998e2ba4": "pcb_L2_s00002_twA_defect_list",
+    "28351d6578c4bdab3b4075a0b303d00d3af48010960d262a0ed285cc57efdbd4": "pcb_L2_s00002_twA_empty_footprints",
+    "b8c1b7397ee11e578f03d693232a8960a63f6593b00e02b3544acbb3ff4b7398": "pcb_L2_s00002_twB_defect_list",
+    "7348a71d44010522bbc61a843ae87396d31e23b652152048513945d7197f5156": "pcb_L2_s00002_twB_polarity_marks",
+    "71fda8f970ed5c68b019957623aec508da52c20ad3e960a43196b38f0981e27f": "pcb_L2_s00002_twB_resistor_marking_R2",
+    "5c23e1a910743bbbf63fabd560a69d9b89a6c2079c51ed9b352cdd354eb7bec4": "pcb_L2_s00002_twB_empty_footprints",
+    "24634a2516f77c2d96e088091f1a1ca717d3a3ec89caa4c2ca3d8cae7b0ba4d4": "pcb_L2_s00002_twC_resistor_marking_R2",
+    "bb90f25c94b6232fcc402372ed944dcfa95e4495bf7b61059092613a6997db0f": "pcb_L2_s00003_defect_list",
+    "c6572d89fc20dcec55871f4a2e8d99ff858e7f84180305f58724d2c006046b0f": "pcb_L2_s00003_polarity_marks",
+    "20652ea66de5d0e12fa4df234e9169b4a0beb6b9ec913770025a3f1d1a316341": "pcb_L2_s00003_resistor_marking_R2",
+    "166767f4624ef70f534fc8dd3894fd3d8f47266e5ddcf192010f7ab698a8389b": "pcb_L2_s00003_empty_footprints",
+    "f5d6d6c3ef1442e62da0dc36ea4b4cfecfd5fa07032ec590352d0b630bafd633": "pcb_L2_s00003_twA_defect_list",
+    "fa3f31aac6257370cb506c8e022387f8a4529dbf31b3b98774d0661d57459e83": "pcb_L2_s00003_twA_resistor_marking_R2",
+    "cd2db7c746b3c1f525ef1c24a2f886ec38d5ba2a3b52868e61f93f8478d6965d": "pcb_L2_s00003_twB_defect_list",
+    "77d8240347604113fd43f36ba0c234f2b1afb936f746655f721a31129e5154f8": "pcb_L2_s00003_twB_polarity_marks",
+    "6f3d05e975fc5577fb315899680d466808f5966a632e058f0ea864db188964c5": "pcb_L2_s00003_twB_resistor_marking_R2",
+    "3cac76ebf8281f7193222f3ba05f48b49bbd37b3caf57441a442e5f9d080a153": "pcb_L2_s00003_twB_empty_footprints",
+    "f52f229950c72979783baa0a09ece8f08120d81998b3adc8f2a94233df9c5f2b": "pcb_L2_s00003_twC_resistor_marking_R2",
+    "1e6084092bd18149c41ec24aaec7426b31d77d48f26caeceaefcb2ebf9498f6c": "pcb_L2_s00004_defect_list",
+    "ca04e95b673624874d91348f915b4b7e67dc8a793431546e417f9a43f18ff218": "pcb_L2_s00004_polarity_marks",
+    "4511105e3026eee2df4a98503187985efc6c5a4691eb3b8120a1bc7e85efaf70": "pcb_L2_s00004_resistor_marking_R1",
+    "8b5a9e9c85587db9eed6740382685324fcbb98280ee81665c91391e7d4abe5ed": "pcb_L2_s00004_empty_footprints",
+    "3d7ca692a4405920f4ab8f8a760b1a3d3de5053a10917f37f4e3f19c9ec4e3c7": "pcb_L2_s00004_twA_defect_list",
+    "173f0c14117cb4d2df15800ac10f658ce401b595beff0be7d96b9e89a399c62e": "pcb_L2_s00004_twA_resistor_marking_R3",
+    "151b1ffe3a77571d75188cfee91d6631380af7595ae032e423d99849d1d63b50": "pcb_L2_s00004_twB_defect_list",
+    "e1da83d21cb80b6ea1035c61f18cfda220387893e027db07b82b6392415e87a6": "pcb_L2_s00004_twB_polarity_marks",
+    "6c1db36f30dabdae090963f03175e4ba79f009998d2852a0e603fbf7d05759af": "pcb_L2_s00004_twB_resistor_marking_R1",
+    "6381efc9d3c37924a171e4808d655666df28e804ae9778e3c0d00cbbcaff48f1": "pcb_L2_s00004_twB_empty_footprints",
+    "f9de204b6526b7a8093486e2a6c7c051dbc5e17dd0f95fb57acb3ec3eab444a2": "pcb_L2_s00004_twC_resistor_marking_R1",
+    "97b1fae1686b7c9158f5e8ea578ce66b7e8555f6eef731a36dee6210771d12fc": "pcb_L3_s00001_defect_list",
+    "4d0224ae6cf28f60802336956bdebfd175219538096556f62e69812106f9ec1e": "pcb_L3_s00001_polarity_marks",
+    "3b24828dbb9ae0ee6c1089982ce3ced8f83a8f2333cb839558b1f454e3cf6884": "pcb_L3_s00001_resistor_marking_R5",
+    "357b6d6234581fadd6481986ab1bf715fcc280282f88d882ac6795ad647e1263": "pcb_L3_s00001_empty_footprints",
+    "ea8579f0cadbf877fb26b220d80a645008fd24c8324664858494cf872cd5324d": "pcb_L3_s00001_twA_defect_list",
+    "72281b0582435d41058daa25fa4af685a1d0d4bce27f05ea2b79cd20d7caf7cf": "pcb_L3_s00001_twA_empty_footprints",
+    "98d069871c9c51a6889fd1ae6e0092e4498d954db9c33487476832bfc6abe353": "pcb_L3_s00001_twB_defect_list",
+    "7d18521e46ab6c3310eb8117a0deeaa5520478babd452749eccb703eee0cc762": "pcb_L3_s00001_twB_polarity_marks",
+    "dbfb0a8beecdb68341632b49fdc62a7046b877c3a21347136e24a60a5f380396": "pcb_L3_s00001_twB_resistor_marking_R5",
+    "84a94c56a39b5dd15ea8e8505523fe0e8bfce8bb413230628c10a69912148595": "pcb_L3_s00001_twB_empty_footprints",
+    "66c66a059d458261b9c378e6f337e05735d5cd84f8c791a12f549d2066b0bc7b": "pcb_L3_s00001_twC_resistor_marking_R5",
+    "d582faebb25e775f6db35ead62f58a76dcb462bac4a661a73ac322e391786c10": "pcb_L3_s00002_defect_list",
+    "c948b1b0b3dfca2cce2c0eae42325df4b705bd582f0e5680c97a43762388d58e": "pcb_L3_s00002_polarity_marks",
+    "67527e915562e36642cb28907a47606486f1e4b7950fe7b019b7f498e96dc205": "pcb_L3_s00002_resistor_marking_R2",
+    "a83c15f596fde2e49d54429c78f1f9338e4634230b2730b0ae9b1e38d61e899d": "pcb_L3_s00002_empty_footprints",
+    "6b2c541a8f1f93c748fe173cdb27a183c288b23a298b47962e99992ff77e775a": "pcb_L3_s00002_twA_defect_list",
+    "e4c5e33937f235adabbb1b3a77dea4aa7158d394dc4a4d83e25e1761aed3d605": "pcb_L3_s00002_twA_polarity_marks",
+    "934974cf1aa0d0135be7d3fa72b752e4cfa2b2bd6be489179ab5dad241d15c21": "pcb_L3_s00002_twC_resistor_marking_R2",
+    "12d5d0ba2ce96bc63199df2a934733e87a27e5e113f90ba35890599b51db12ad": "pcb_L3_s00003_defect_list",
+    "e87b720f8e70aca4d64c5769a1357a5535af97bc5470cce92038a9779528d8d6": "pcb_L3_s00003_polarity_marks",
+    "2e6747375c0c7b3ea25f9a251ecca53425d252ad76fcf09b8671504886415809": "pcb_L3_s00003_resistor_marking_R5",
+    "33dc02566d5e7ce4c62c9563d2d4ce0b9b4cc2c0afe081f0365280cdde25e62d": "pcb_L3_s00003_empty_footprints",
+    "9207f34ebf054638bbbe18c5f29693e5d69f6e5ee45dbc2b8077c76ac46f1b60": "pcb_L3_s00003_twA_defect_list",
+    "840922e60b6207d7a371808443b09eeb4e415d62be375e67bb7418815024a7e7": "pcb_L3_s00003_twA_polarity_marks",
+    "3056181dceaa4f9edb95c50576fb246c687d9c85d83c9ecef7dfb871c6fafd40": "pcb_L3_s00003_twB_defect_list",
+    "244ee81d30e9ea8e44c0bf0f49cc48a6971d29d814405dcd98ea30b3f9ac7daa": "pcb_L3_s00003_twB_polarity_marks",
+    "85ff0c4e77f66c7edb68c88840fb158b0c2fe6a345f7213bed04938caf63e284": "pcb_L3_s00003_twB_resistor_marking_R5",
+    "0d31da4b9014e4d701bbaa6bf95506c485afe9d1aae54176f0d8550acb0037f5": "pcb_L3_s00003_twB_empty_footprints",
+    "0005be716d65a59de6543cc1f6e0f6b5e3915145c5015a347c02ca5e55c27019": "pcb_L3_s00003_twC_resistor_marking_R5",
+    "493fc3cf619e046e6e65d5dd8e7fe4f749cb56f19b38de6284ec3603cdbb640b": "pcb_L3_s00004_defect_list",
+    "b167d26ac8010270acfdfa9b25599310075866ee15adb94ff9f4e384082b00ea": "pcb_L3_s00004_polarity_marks",
+    "893507723be94ecb45109364e7776c05932b74a296c4e935a914a6edc4dd451a": "pcb_L3_s00004_resistor_marking_R6",
+    "154a5bbbd80ad96748e1fa4ed72a4b71a055f7468c051c134311c8b93aed96b8": "pcb_L3_s00004_empty_footprints",
+    "b87060c2a6be60dad34b2a9b2a76dc16d119bef06e5f28e64eadaae8a0734130": "pcb_L3_s00004_twA_defect_list",
+    "a638574fb218ed31a905f3c3ead38af9877072dab95c3d709fd7012ba4f87fad": "pcb_L3_s00004_twA_polarity_marks",
+    "a4772fc21c4fe1aad25cd06b8bf3946789462230153f2b785ec70a245fb48c43": "pcb_L3_s00004_twB_defect_list",
+    "5aefb7ab889ab4cd24185584276c80206bf1089b672c242306d7f57fe32ea33b": "pcb_L3_s00004_twB_polarity_marks",
+    "8ce1d36c0491f2f4078db536d9e58c0be74a1796e9ab1dbe868799b6eef4973a": "pcb_L3_s00004_twB_resistor_marking_R6",
+    "be5faa343eb0fccd53399225241c79e8065e01f88d05747d1a0cbb2ae1aa56de": "pcb_L3_s00004_twB_empty_footprints",
+    "bcfb93edafa6a1ad420006261b016e014c48a9551418141a187f826bec45a501": "pcb_L3_s00004_twC_resistor_marking_R6",
+    "83ab65c68a66d2c7b47cece074292e80f8e90c2caa8e0efbdc86d430c4d9d152": "pcb_L4_s00001_defect_list",
+    "e2a2592819325d1b0fc4f4ae270fc0a826be51dec584b5fc9aa9e8b5d375b1e3": "pcb_L4_s00001_polarity_marks",
+    "a491e944ab00f8677c8f6d16b2845512d4b4daa7dde51211311bbe475d87f15c": "pcb_L4_s00001_resistor_marking_R2",
+    "deb3feb786b2acb71729c6300e8606b769d783c72939cf67585e38cc4afd1574": "pcb_L4_s00001_empty_footprints",
+    "2d864cc1a88318c641604d3e9394f449a1680c35101bd3a1024cf1e9a638f273": "pcb_L4_s00001_twA_defect_list",
+    "70bda3e7701e87052d92df4cfef25ff249e9d9698edfb4a711ba21dcb9e4147f": "pcb_L4_s00001_twB_defect_list",
+    "3d071b3eb69b16f02f462166d6bfca354f55926ef5a2032e226308657fb5043d": "pcb_L4_s00001_twB_polarity_marks",
+    "5f2c58863f68044cd8973bc44ba0e5a4c2eb8c04677f5767833a3de7a14c67c6": "pcb_L4_s00001_twB_resistor_marking_R2",
+    "fd72bb0a91d6a4ea85e36dd030c52732544f122dea5857ba004e74d44b65ce1b": "pcb_L4_s00001_twB_empty_footprints",
+    "6dcba3b89af7f563b736b80489f387333999bc080a69889e79bfb364d03a4442": "pcb_L4_s00001_twC_resistor_marking_R2",
+    "67f11ec94bdbe7c90e5d4f230ae574669351f340d31f450b335662ddcbc13124": "pcb_L4_s00002_defect_list",
+    "5cbb2be806b785881a6aca7d2f4a2a6bcdb6940f754f5d72043224376b1ae97d": "pcb_L4_s00002_polarity_marks",
+    "98d00c570a0f6c858c22d1dea95a7f7a6d744b54a3abc0f3f759d7560d958bb2": "pcb_L4_s00002_resistor_marking_R8",
+    "22544648b333838ab93091b47a14f8dddc1088964539f19e3bf87769aab08777": "pcb_L4_s00002_empty_footprints",
+    "7d2c51ec522ddefa014610b3cc7bb5f3b96cd558eeb630b3d25e1151cbb727fb": "pcb_L4_s00002_twA_defect_list",
+    "65e837b7dfb1befea43c07172cc78cd14a3be28089bcd334c2619a3fcfffe8fc": "pcb_L4_s00002_twA_empty_footprints",
+    "39152e0ec7b279e627f303b2150d7d17e80050b92cb4f892a8074219b0dbd692": "pcb_L4_s00002_twB_defect_list",
+    "bd4644f173da02c64c1fe26f603aa539d5eb3f3dd1524dcde57c5c59d5630bea": "pcb_L4_s00002_twB_polarity_marks",
+    "9abb4d85d4bbab064b588c5bd7b5f97b6c577a18cbef4a42947bb780058e8078": "pcb_L4_s00002_twB_resistor_marking_R8",
+    "51643c67a5e0d32aea3a12c2df0edfc02492a5bf6eb89a06858f0f4a5edaefcd": "pcb_L4_s00002_twB_empty_footprints",
+    "16e55427aae57e424688d3aa937b3d3233168b477210bbdd61a068e6a65e9c31": "pcb_L4_s00002_twC_resistor_marking_R8",
+    "7d6937c3f6d2ff12dcfcde1499bbfb1045ed2842cad88c7c18e169435f9caa8b": "pcb_L4_s00003_defect_list",
+    "8c2d036c28d4b6520e7595770c1a6c175c5ef1272898bf53e1d9e7c70cab9d86": "pcb_L4_s00003_polarity_marks",
+    "aaf9b54ffa317d7ea1f8cc07881b99379a7e2332886ff6db5782b94852e7546d": "pcb_L4_s00003_resistor_marking_R3",
+    "1d27d83b2b630e636668acbbe2d1c0a339df2b567bdca7ab6c7e53f9f7fe58e4": "pcb_L4_s00003_empty_footprints",
+    "7be18528441e810472ff973b038265bf2782a249c5e08270c54b1fe83861d639": "pcb_L4_s00003_twA_defect_list",
+    "0fd99597d0b7fd5b1c243b4fbf5b66d60ced91fc93516793a15a7149d62563fb": "pcb_L4_s00003_twA_polarity_marks",
+    "4290f2f43d1b704691ef8912643f62f15477f2a4061e10495d8a6ff16bcb501d": "pcb_L4_s00003_twB_defect_list",
+    "54bb63fb271bbb4c3493b9587fabf218ff43a6eb22cc93bf308c781c59bc367b": "pcb_L4_s00003_twB_polarity_marks",
+    "5a8ed2c3ad5fc9eefcb20cef016ffff02d9236fb38653e9a2b9f8e7416457e53": "pcb_L4_s00003_twB_resistor_marking_R3",
+    "ae0ebd26d78c19a705d01fe5bf095ed725016c6dc7d4f79f6df0876cce7e80b6": "pcb_L4_s00003_twB_empty_footprints",
+    "3151662b00f80b67e7b098edc201fbe815f1c81b463bec0a4189f48bad07def7": "pcb_L4_s00003_twC_resistor_marking_R3",
+    "7823a29630c98f934fb543120409ac53d4a7bd27d7c76e0dca276f9ec0d76154": "pcb_L4_s00004_defect_list",
+    "b97b84a6ffe24332a35051ddd52f9ef3e01924341f21bbe380237f5e1c5428f2": "pcb_L4_s00004_polarity_marks",
+    "9929bd5df51a236e619210443c62e8f82c55b0c697f7556a80db623fc32bdef8": "pcb_L4_s00004_resistor_marking_R5",
+    "e74e3a98e43ae7c1225a1b00cc8c550072b362aeba616d3d8c149540ef677769": "pcb_L4_s00004_empty_footprints",
+    "34519dd85b2cc86f2b2df8072bb260747cf992e38132ed7a2f1bf30efcc3e13d": "pcb_L4_s00004_twA_defect_list",
+    "827f383eefdc6eadfd00158acbf8d8e69066ab8ce7bbe4f79bc6a75b7e424fb8": "pcb_L4_s00004_twA_resistor_marking_R5",
+    "35229803a1e7b2b0c37e10000a48fcf8a9cee8e6a38e7a14bd91b074d072276b": "pcb_L4_s00004_twB_defect_list",
+    "0a9e7bcb1e38888bb28a85bf6e8f47f78f9960cdc27db40c3531562e91738c5a": "pcb_L4_s00004_twB_polarity_marks",
+    "180a9fa39b9f5c9bd25282e5095f0228e79066c2b67316869159c05bde4a6b47": "pcb_L4_s00004_twB_resistor_marking_R5",
+    "ec95693887446d8edb1ee1451c305a9fc704b7e598e04b7663e4a3579d7ec5f9": "pcb_L4_s00004_twB_empty_footprints",
+    "7cc923aa484cee34787fc99c494440229e8bd44a582f319dad07c8c448892220": "pcb_L4_s00004_twC_resistor_marking_R5",
+    "93f8b5a8f0bf422bc31cd1d9351ced98bba219c71cbfc9dab65fbe79821caf10": "pcb_L5_s00001_defect_list",
+    "105de91d436b5ba61a0874ca04bbcbf5fc7e0cd1790beee39059755100abf8d7": "pcb_L5_s00001_polarity_marks",
+    "9e61e5fbc6fc8099e6a352b79793d8be3afab1c078a20d09db14ac5fd242073a": "pcb_L5_s00001_resistor_marking_R9",
+    "d0b13d4450f57595dd0bb22fb3a780dd5742d8936396bbd153f7b097d7c64b07": "pcb_L5_s00001_empty_footprints",
+    "4d8906da03ad6ff2dcd51c555af085d421f368d9fe494f2893338fef8f5d9954": "pcb_L5_s00001_twA_defect_list",
+    "6f674f1acf67c6883e24d905b8b24492983bf3c834241999ac4e228d78a7ed1c": "pcb_L5_s00001_twA_empty_footprints",
+    "ef717fffd559e3e9fe6613e193a50894876a29214a54f9ffb8d7497777c8f9a3": "pcb_L5_s00001_twB_defect_list",
+    "fc4477e28de0b5763d8117f3d15fa388abbbd24060bb3f63734eeb4df27618ba": "pcb_L5_s00001_twB_polarity_marks",
+    "7ff99c495942511e5bd41e501e6e2f905dac3d13ed844ae1f6e38ad26523d5f7": "pcb_L5_s00001_twB_resistor_marking_R9",
+    "c630f8298df44bae1555b20d23d3e4b20ff82ad34992f4db4970cc98afc1771f": "pcb_L5_s00001_twB_empty_footprints",
+    "cbbb7c3a4007fdd3011f5263672e6c7c9d869722749031fdc45384ce95f02e75": "pcb_L5_s00001_twC_resistor_marking_R9",
+    "e278d05060dbe1675dc745a8fc96041747e81ced1e76b7ca2a79512f7049b5be": "pcb_L5_s00002_defect_list",
+    "5dea3e3ff68c06ebba7fcbb66431b7d9e2d02d428c0521ca2a767947e64e60f9": "pcb_L5_s00002_polarity_marks",
+    "69592c4ca514b3740199aec06a3d3a83d3799c0265e07284c18488e885ebc7a0": "pcb_L5_s00002_resistor_marking_R15",
+    "8821d7421caf4647e9a4f2115edc87b50959572f399a5415ec96f9eec617f050": "pcb_L5_s00002_empty_footprints",
+    "8d9aaa6c492a5f97d96cdd78806b6c9d923f9892cefbda6eec90ce496b0b0c95": "pcb_L5_s00002_twA_defect_list",
+    "f528affe99e08499865df2720050832a35ee1fa0c33044b7fda535246c83a5d0": "pcb_L5_s00002_twA_empty_footprints",
+    "d882a4323194e6e112a07b5f92f1556346f838bf39bb44fedf72c910573dc754": "pcb_L5_s00002_twB_defect_list",
+    "2984a8e810d152dc4ec7415ad2875f2ee6bacc1bc1db1cb5bf5669f3e7aa0ef2": "pcb_L5_s00002_twB_polarity_marks",
+    "09cd5ae88ed445731368d028fcbfcadf7ebf4830e6f82c056c01b08468e9f793": "pcb_L5_s00002_twB_resistor_marking_R15",
+    "a2e0247875e7b28137fda34d8ef8e0c307b9cb02a1fbe9d8453f68fde799604b": "pcb_L5_s00002_twB_empty_footprints",
+    "a68dd9dfcf4f3224e38274fa8ca646abd18f05e101900e55311ed783a97bdb93": "pcb_L5_s00002_twC_resistor_marking_R15",
+    "7b700839662267733fd2e2780fc3c00df7e140a461c5609d12485eea5cefbd4e": "pcb_L5_s00003_defect_list",
+    "6d40c6b8eb41c282ae9bed98feb82df8e762a681beaf65be4a09f3afd9f76a86": "pcb_L5_s00003_polarity_marks",
+    "9c991dba13915b1e01caf5fbbe5587174eed2bf8f80acc364ed93995e7f6ac95": "pcb_L5_s00003_resistor_marking_R10",
+    "6ab97b30e47d6995e184f77e2562cc0910c7ca1fdc2c16b8a3cf869100f032a2": "pcb_L5_s00003_empty_footprints",
+    "c9ee9e6771a3d4255dbe6df1932ee863c6d1d6b26f54673e6321c3f715cf3f2d": "pcb_L5_s00003_twA_defect_list",
+    "316bdc566757de16a3cbbbdfbbee6ff497875b132f52ffb902548286ed582299": "pcb_L5_s00003_twB_defect_list",
+    "95f7733f86c377b198b0a733716fac44eaeb7006627472053d3cac613633cfe8": "pcb_L5_s00003_twB_polarity_marks",
+    "8941f7126317d9275aacc508f6ac7ad1806fe10c68a60932d9c7a3692d479ec5": "pcb_L5_s00003_twB_resistor_marking_R10",
+    "3ba6b09251c3581ccd68d7243ab6c29d800c294622c8bf3f9e61ec3f7f7a642d": "pcb_L5_s00003_twB_empty_footprints",
+    "061cd0c537bbaa76e1b56728663bf90098791c054e633089416d58d86510a553": "pcb_L5_s00003_twC_resistor_marking_R10",
+    "606855deda48e87d1f107c0d348fd055016f3f257b65c67543eb956a44f09ced": "pcb_L5_s00004_defect_list",
+    "293bd57af4e8f3b6ed333984ded2622e6a9eac21c1c1086dc4e922e269446e7c": "pcb_L5_s00004_polarity_marks",
+    "33c82c0197d24224e89d9317a9a80c909db61d56f4a54b4ba87aacc21a148683": "pcb_L5_s00004_resistor_marking_R11",
+    "6cd75191d5a647e9b2cdcb0ee91a7888d99e3f72627eb57e34f10b5d5e7bd167": "pcb_L5_s00004_empty_footprints",
+    "de2265c7a22597517ca095f512d91bd2dee65086aa1e5b639145fa54794fe71e": "pcb_L5_s00004_twA_defect_list",
+    "aab2dc520bd8b893a758b75ee5382d8c35c7da9976d3d09a45ac930461767ffc": "pcb_L5_s00004_twA_resistor_marking_R2",
+    "9898314ee334583926cebc266f9ba0c5b1857b782fef6df28356d974bf26f9df": "pcb_L5_s00004_twB_defect_list",
+    "a5a46594896348547c8a40300ffec1b7b1f6e0f2ed3fb85c72e78f11350f623f": "pcb_L5_s00004_twB_polarity_marks",
+    "e80336de3c9b1e1205dcb6c0d358b212d1f207aa963757b5f9afa2fad9f61d81": "pcb_L5_s00004_twB_resistor_marking_R11",
+    "2a610fab3aa93fcd684941049a9b85d89235e4d8b9a4c19c461f85e54bcb1e40": "pcb_L5_s00004_twB_empty_footprints",
+    "8b5f7b09a1c980fc73af941ba71f8a618dd145384d8f48219edebbf80a30004e": "pcb_L5_s00004_twC_resistor_marking_R11"
+   },
+   "state": "fetched",
+   "create_reply": {
+    "name": "batches/8w00940uswlw10v0v21a0npxtpcdktinyvs5",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-3.5-flash-lite",
+     "displayName": "vtf-exam-gemini-3_5-flash-lite",
+     "inputConfig": {
+      "fileName": "files/yqz5242r69jx"
+     },
+     "createTime": "2026-12-02T04:27:25.467593645Z",
+     "updateTime": "2026-12-02T04:27:25.467593645Z",
+     "batchStats": {
+      "requestCount": "214",
+      "pendingRequestCount": "214"
+     },
+     "state": "BATCH_STATE_PENDING",
+     "name": "batches/8w00940uswlw10v0v21a0npxtpcdktinyvs5"
+    }
+   },
+   "checked": "2026-12-02 10:09:08",
+   "answers_ok": 214,
+   "answers_failed": 0,
+   "cost_usd": 0.0647
+  },
+  "gemini/gemini-3.8-flash": {
+   "job": "batches/q8ih5jst9kf893klyrxa16jbhk8xa9bw56qa",
+   "submitted": "2026-12-02 10:11:05",
+   "n": 214,
+   "input_file": "files/pl2arj7i3i4u",
+   "keys": {
+    "f6b9426994c52a7ac4ace49451b018a9c54fba6f20098e8c70cdf1f7675ad879": "pcb_L1_s00001_defect_list",
+    "15b9e0cd6579f9b45bffef84a29d55bf31e183fb732041fc7edd94451678d850": "pcb_L1_s00001_polarity_marks",
+    "7d7be252b8cfd5eb9311df3122413c06343544ee6b9053940b8e74ae711aee5f": "pcb_L1_s00001_resistor_marking_R1",
+    "4d472a6085c321ca7f24302c9327c794e61fa136c26fe21f0cfa8994d5b6b4b8": "pcb_L1_s00001_empty_footprints",
+    "987347f07ca13fd416e521592bee16bf03c1a6f9087087175a7c25d7ed83b4c4": "pcb_L1_s00001_twA_defect_list",
+    "d12c21e82b1373471fe9d34b1cdefb62e6bda5caa642b52dbd5ed8664d6d7f4a": "pcb_L1_s00001_twA_polarity_marks",
+    "b1615d85efa4a9d8d7dc99abe8450650be8d37f941ccd3da60cb44a8f9dcfde6": "pcb_L1_s00001_twB_defect_list",
+    "1cb2a014153dbce69d20e3176969b99b8966287620d425a49347c5345522dcff": "pcb_L1_s00001_twB_polarity_marks",
+    "84f6e122d3b03095854236e7c6a6c10890a2567a346d4fb8a9ee358d3d4d4114": "pcb_L1_s00001_twB_resistor_marking_R1",
+    "b8bf7643e08ce4c91474a615a298356476a64634d34efa7211cac711eacebd6f": "pcb_L1_s00001_twB_empty_footprints",
+    "587ce5c5f83700457c72cef71c6e04012bf6a22a611e543d7e86a7680557c399": "pcb_L1_s00001_twC_resistor_marking_R1",
+    "3a70695b55eb51b0f3b511cd6c2203225c55f3def00ee430c9cb0f5b2c99bc21": "pcb_L1_s00002_defect_list",
+    "d3d81fd61139ea2265e52c3d7ae78f64504bc325caaf2e734ab763c655e388da": "pcb_L1_s00002_polarity_marks",
+    "24afbef2a42800659815341304f699abe61674fe6e0a69b7ed0b0bb1b91f0541": "pcb_L1_s00002_resistor_marking_R2",
+    "61ab436304000b1ee382eebcf1ccb829a8ba9f5893d59ef262ab2b9d1c6d6817": "pcb_L1_s00002_empty_footprints",
+    "494488ca3700f56ab4a81492367ee2941d260793657b951ddc621de7f7c49362": "pcb_L1_s00002_twA_defect_list",
+    "8b6088aad621f3060ba32c2315b5823debb231e7f61fc5cc04a734e972610a12": "pcb_L1_s00002_twA_empty_footprints",
+    "be815e8c466550ca55dd4bf85d699b8b34d519265a6a72ec7cc5a3f5a87d19ea": "pcb_L1_s00002_twB_defect_list",
+    "18a74123fd94f53b9f06de5da2615db2a1547023951cfa5d6a566639c95091dd": "pcb_L1_s00002_twB_polarity_marks",
+    "b9131f0b5714fcc3673468eb1138f8f9afc60be1e55b2a0cae73e492b42e90f7": "pcb_L1_s00002_twB_resistor_marking_R2",
+    "620d33fc612c21a1624bc03bf8c6477322a5bf090aeb7c34b267f8d6bb9bdc53": "pcb_L1_s00002_twB_empty_footprints",
+    "ba9fb181bd1ae0067a3265ce4f100a8ad0e0834313ddeb925f0aed32356f54f0": "pcb_L1_s00002_twC_resistor_marking_R2",
+    "494d5fa28377890fa677a944303840fe05405e42818e3c7f30d248e3661d28c9": "pcb_L1_s00003_defect_list",
+    "8cfb7b17ae05ba5b78d28bc590f282c333cb7275c8f181025f6bbace11c41064": "pcb_L1_s00003_polarity_marks",
+    "add6d9ff41b44c4e5e697a3d3165243eeed077b4d1e314d094e48e4c1fac0998": "pcb_L1_s00003_resistor_marking_R1",
+    "1176b23e8f71ea4177bb71de1b38a20c9282dcb190266ce6c7975a8718adc429": "pcb_L1_s00003_empty_footprints",
+    "6d44147b40d7e8935c7d51c81e2ec521475cc61110362421775b01cb0d520335": "pcb_L1_s00003_twA_defect_list",
+    "7c841a3281f27b5aa04a4f25c8c304cfdff6fa9ba3ea2a72765cdb94ee5c50cd": "pcb_L1_s00003_twA_empty_footprints",
+    "a73b9952642a0dea79940cb3a70a36fbce6e0007244e0494f284d12feb65bc5d": "pcb_L1_s00003_twB_defect_list",
+    "b614f4f44f17336c3f9f6fb6e50a0ec88d8f77c6b011c56965e92087d38e3d2a": "pcb_L1_s00003_twB_polarity_marks",
+    "5daa01b1316606b9bba97474e4d97922b0e9ea3e6b4fe6220137bc8727a40e36": "pcb_L1_s00003_twB_resistor_marking_R1",
+    "88494d4ff8106ed74f652d1aac8a022c6010ca0cb0e4782563eda8fc886b4a41": "pcb_L1_s00003_twB_empty_footprints",
+    "c9870b6e9862c43ce1c1bba7b814dd871588769b192230332301d0c37e19b8fa": "pcb_L1_s00003_twC_resistor_marking_R1",
+    "1b327df26ef180abec111c93eac71174c7a267b780dcb8cca67ab99584313ab4": "pcb_L1_s00004_defect_list",
+    "944baf400908d22fa121be56d2a3d80f921bc2bd8fe421f0f9210fa113dc4c27": "pcb_L1_s00004_polarity_marks",
+    "718f122e300f2514b9ca12846833c2af426dc0c7274d30190a610780725cb90e": "pcb_L1_s00004_resistor_marking_R2",
+    "af7dfbf204ef848a0037c98f88bea807a869ec4ae6ded8e6332d8c5dfcf0e0ed": "pcb_L1_s00004_empty_footprints",
+    "09da33bfa52ef13847bef964e59de558ad640ab6e6f2e1d21420ca78125f2b07": "pcb_L1_s00004_twA_defect_list",
+    "7ea7c1aefff50e7bc00f0ea6749c4ca585854bbf7247f8dc2897c9669b66c871": "pcb_L1_s00004_twA_polarity_marks",
+    "4fb3eb0749a7d34653084667e548b8935644e0600f8636a7f1459534012bcd4f": "pcb_L1_s00004_twB_defect_list",
+    "e2df5aaa401ac27e0039c692693e2aa696c3501c53acb55c4feea72cf6949d66": "pcb_L1_s00004_twB_polarity_marks",
+    "8426899a340f5130f44ad42cda555ae7a846dc5be0d9ea2b2a02dfd16448fea1": "pcb_L1_s00004_twB_resistor_marking_R2",
+    "ee0fd2dbd2a3ae72324165763949380efd637231e0b002afa8d8692312d1b072": "pcb_L1_s00004_twB_empty_footprints",
+    "f6d026aa09ef94b65a0fc18b72bd1f3e0a58c9174adbb5cea75faa617009a0a5": "pcb_L1_s00004_twC_resistor_marking_R2",
+    "8a4e5ec221233704d4d03215f4161fb0603f2f51986ceb19108ef345cf1bb935": "pcb_L2_s00001_defect_list",
+    "31809ffd6464f73431a3596e9892c9e97427fc4e140f413d39eb8a19ca4dff0a": "pcb_L2_s00001_polarity_marks",
+    "330903b66b167fc792b65f9be22ef2a37ffee92131432ec48fc16bd0b58afbad": "pcb_L2_s00001_resistor_marking_R1",
+    "6b6e5194b4228ce38d17197ce868d608bc16daca5da8b23cd08c737c833d824f": "pcb_L2_s00001_empty_footprints",
+    "e0ed4852d11ec7d64a614e9389eb27ca479b4d989e6aa826c2e2f7f0f507fe67": "pcb_L2_s00001_twA_defect_list",
+    "3f6cd1ad2644cac0b35e0cdef0e98746a8eecf0f64c8581167352a62f8462d07": "pcb_L2_s00001_twA_empty_footprints",
+    "39f82f24ab1e550ea9ad6d572ad7456e1d33bfcb879639c26ba68c8cbecbf148": "pcb_L2_s00001_twB_defect_list",
+    "3a2b6a0d5eae7cf8fcfb1c87570625415c2fca2f4fc8f47d8289c8bcea543dc8": "pcb_L2_s00001_twB_polarity_marks",
+    "44f0bec2cabfa477e15c6e7bf0b8a6f60b94d91d126e280302551ac38e3d28a4": "pcb_L2_s00001_twB_resistor_marking_R1",
+    "0299516a75ba251cd868754373232fdb5f82371549ba23cac12faf75b4097abc": "pcb_L2_s00001_twB_empty_footprints",
+    "97fdefbd1f8b0262829a3a59b363f514411e1e43bf47914625c647e91f3a1dba": "pcb_L2_s00001_twC_resistor_marking_R1",
+    "6af0831779cc8012adf78e1acb4b3fcd350f38906a287b228fce57da9b8620d4": "pcb_L2_s00002_defect_list",
+    "96c2c041e7d1c183ee31f4146e28617be4dbb6271d586585384ae0b66425dfa2": "pcb_L2_s00002_polarity_marks",
+    "3b78e189279af394dc0d75d528c195e492924d9f17de344529c432def1097f18": "pcb_L2_s00002_resistor_marking_R2",
+    "cb8354d8aa9b4e75af95f1b27bb8ff1505e6b00c99cfc88f98db862cb7812961": "pcb_L2_s00002_empty_footprints",
+    "6809a11baacb98689d05b789e990a377c8dd31ec116e905163b3b9be81e2cd8a": "pcb_L2_s00002_twA_defect_list",
+    "2e356c529b4a1c8b9d4bf1c7e06ee7713e1efc3725c4109544274e2529f73ae8": "pcb_L2_s00002_twA_empty_footprints",
+    "60ab1ffcaf8c474df636546184f577d543fb6e79fa4a7ca2501c98c705d5282c": "pcb_L2_s00002_twB_defect_list",
+    "8fa608fdf275821623baec1df0c357a01377d053ccdb92b6e76c021b7a20f6d6": "pcb_L2_s00002_twB_polarity_marks",
+    "90bb1899665d00ff20d6dd14cf27b152d99b571c74c6484bb4b36f7cd2758d3c": "pcb_L2_s00002_twB_resistor_marking_R2",
+    "0cedc5d312c5ddbf44b5117ce58c87999f07322dd581bc9e2642644df8aca17e": "pcb_L2_s00002_twB_empty_footprints",
+    "65a19f6bcd2e6bc6e6cf59495f4f30310e44b2d1db08768954d3c33801fb67d9": "pcb_L2_s00002_twC_resistor_marking_R2",
+    "5b23e45c1725e09e5845bef6d880e50953882842cbd5dae6c451cbf10ea39c7f": "pcb_L2_s00003_defect_list",
+    "328eaaf2663185a6205c2a255b2329f2b035b7e702ab7140f141be5c7705780f": "pcb_L2_s00003_polarity_marks",
+    "9d2b47f98a09fddb6d9cf33d53e4909d6e7b027a74b395f8c4debabe46814036": "pcb_L2_s00003_resistor_marking_R2",
+    "78431400c7e8914ffd8dfd45a36d49b42af2dfffd945e8a6f9a3976b2d53c58f": "pcb_L2_s00003_empty_footprints",
+    "bed80136e2b70f3f282b9cb785e6116ac308503c566068664e0117ddbb505104": "pcb_L2_s00003_twA_defect_list",
+    "b0247d194b4c9dbeb3f01921abe65b59009d25c3c05dad54eec0c97352abd395": "pcb_L2_s00003_twA_resistor_marking_R2",
+    "2897f458641d40bc041ad4c5f01bd183d4eb2fe206541ad7abf7fc21989ae004": "pcb_L2_s00003_twB_defect_list",
+    "53cb07bde0d66f4c4cf87f4b0da50ed9cfc382ae786b2c30de19eb8e96767caa": "pcb_L2_s00003_twB_polarity_marks",
+    "a412de53760df7e5fda588d86b2cc70cf51b1778e6d4bef2ea874466622dc9a0": "pcb_L2_s00003_twB_resistor_marking_R2",
+    "486ed7867b18d4c5ab90e5b982cf30abbef4033a414120fe19d378c0c2a40847": "pcb_L2_s00003_twB_empty_footprints",
+    "bce4dccdeb1b4ae6884476720a65556502fb71cfc5645ceb09e49ce2c32783cc": "pcb_L2_s00003_twC_resistor_marking_R2",
+    "cb70ed02b5b0345e48b58fa87f0cac796b09fc367a206b96c08ff0780108c5a2": "pcb_L2_s00004_defect_list",
+    "b6fc95b3b5aeb896f7cd7571a52e758b0b0d013a039d8cfb83563c523bf0f8ea": "pcb_L2_s00004_polarity_marks",
+    "fe3621d6fc763831e9a9b0919728f3930b54ccc95de662ef63ef7779cb31fe8c": "pcb_L2_s00004_resistor_marking_R1",
+    "9b1e5ff63301aa61bb40c8b7776282d033316f35479aaa1888cfc1625220fe91": "pcb_L2_s00004_empty_footprints",
+    "50a57c58b103ee9b38b6411d92dc8fb33689c6a18f63d7d57ce9a7bf3e5d6823": "pcb_L2_s00004_twA_defect_list",
+    "b5b64c9b80097c6b88f64fdcc101120b1520e54dbc809c060f54a91f48d67cfe": "pcb_L2_s00004_twA_resistor_marking_R3",
+    "7beb5713a2d623477a83902aa78b0d64e9f2bbdceb4f05885f62e273ecdba76f": "pcb_L2_s00004_twB_defect_list",
+    "c0c2c7985606fc98ec39acdfb820ee116bb8502c9079561794f03983c7c5b8d4": "pcb_L2_s00004_twB_polarity_marks",
+    "efc4080a9af0cce26443fa35412197d4905f4cb0dfc9e18084ef2f7508655e52": "pcb_L2_s00004_twB_resistor_marking_R1",
+    "d41c1223f49a934c9bbc7bb508122ef570692dc4018e58bcf01144adb93995e2": "pcb_L2_s00004_twB_empty_footprints",
+    "5fbfb2bb9492b02ec76e0e14ebfdce01941b1739348b2b74e8e04bf86d4b95e8": "pcb_L2_s00004_twC_resistor_marking_R1",
+    "00c1b8f697b397623b4a81f054c901e58f233c45a1c960e8c96757aab9cfcb4b": "pcb_L3_s00001_defect_list",
+    "60e2f19f18b323a12cb2684ae9e995ac9a5283c6ddecc0adecaa8c634aa858a3": "pcb_L3_s00001_polarity_marks",
+    "ddab43508870c73345533fe8c652ce6436b020c8bc670ac7c91acb4c2ff531c1": "pcb_L3_s00001_resistor_marking_R5",
+    "f5a1874743d334c49e0519163088f8545b3bf783dadeabe5234616077d941c76": "pcb_L3_s00001_empty_footprints",
+    "bd0f23e809161d28c9c35eb6efdd3c4cc11d93c91260e20e141feff7e68dcf11": "pcb_L3_s00001_twA_defect_list",
+    "cdc7e7f1b1b5731e5c52862dc4c1d22c3bb124977ccfa37389dcce5d402d9eaf": "pcb_L3_s00001_twA_empty_footprints",
+    "12533368c2e3016230055c8439b6b7f87e7ba73ab82b91445b5429e08a1c1ad8": "pcb_L3_s00001_twB_defect_list",
+    "b39f74209251860b8a2eea91860e3936e928afaaac20aa29f572417a42c8fb11": "pcb_L3_s00001_twB_polarity_marks",
+    "26cfd295dbffdd70ae5c7a5a60fb4d877470a7dd621151b1bd35187789718dd7": "pcb_L3_s00001_twB_resistor_marking_R5",
+    "2b76cf4e5e4301b3994ef7cd6556ee40fb6a92e044f8597adb6d9ae03669e9f5": "pcb_L3_s00001_twB_empty_footprints",
+    "0bc659e0bdf68e9e7437ae97c20e0be5b963a828d3d20fcb4b97c1379c0634a2": "pcb_L3_s00001_twC_resistor_marking_R5",
+    "b45ffc4fa615671d3897c95eaacb92818ff50db25a747a397c53c5a642cc39f3": "pcb_L3_s00002_defect_list",
+    "fcec605445834402c624f891570f4b73d1cd9e4970f79126c6f41e48f1f19517": "pcb_L3_s00002_polarity_marks",
+    "4da929410289b08ed9e5b08314326bac6c1aefe4a6d20d83d41eb67b5913142a": "pcb_L3_s00002_resistor_marking_R2",
+    "41bfba8b7b380c44ecfb4fb3a283b0957d2e43291a26bf92170d9193b3955cb4": "pcb_L3_s00002_empty_footprints",
+    "7c189d1b6e3080a5e10472bb5d2532bfb2a2e72969775ef4a0270fccb5cf577f": "pcb_L3_s00002_twA_defect_list",
+    "166722f04ec4fc54f9343d26d67d54e89d3f7405673bddef4c00f37405c76ad0": "pcb_L3_s00002_twA_polarity_marks",
+    "b6cc35d003649d8d737e5731dfcfb1fef0f8bd306b3d495f02ff37021ab4260c": "pcb_L3_s00002_twC_resistor_marking_R2",
+    "767be555829ee925edc84990ecb7bf99b9ed1de200d26bd0ded3507c36fa7158": "pcb_L3_s00003_defect_list",
+    "ce001b8e678b332086a9f7b626ccfa1d5ab2e902c06d0fcc0e3d9681a1f153c1": "pcb_L3_s00003_polarity_marks",
+    "5248f1b791450fac8eb678ebb7dfdb498ae6386c433432eae3a9771f26f82cea": "pcb_L3_s00003_resistor_marking_R5",
+    "292131910aee5824ad04da6299fcdd27cac5bea18f45da2b41066f9c8826ee4a": "pcb_L3_s00003_empty_footprints",
+    "61bcb56f685ded28eddec180817bac337ddc9945b3c733e97b8ce948c4126041": "pcb_L3_s00003_twA_defect_list",
+    "34af240d8ca8f59a00f9bc6ba7f0905e90c3b9751f156b0078d0a34b8bf0f559": "pcb_L3_s00003_twA_polarity_marks",
+    "6ff6635be914f0051ab74eb823dfac1e32b3a5b17da5e710fd0b0926cfdb433f": "pcb_L3_s00003_twB_defect_list",
+    "3a09ba6e0a41390ae024e27bdfde578a820b1f668b5c9fbed0327d93e8efcd1f": "pcb_L3_s00003_twB_polarity_marks",
+    "df5645b05a77cfde5497fd500c16beaa0372d1454eb4e291a7c29a2b79322a9d": "pcb_L3_s00003_twB_resistor_marking_R5",
+    "7decebc03b3c965a0611c61091d71c0d87ff6db4565339ac31a5b926c2df99c8": "pcb_L3_s00003_twB_empty_footprints",
+    "79544853f091a7caa2503312259f44bccf08cdb0943b1b575a08c5d9a82d9a80": "pcb_L3_s00003_twC_resistor_marking_R5",
+    "b404ed61b8b938479454d16ccde4bde8ddc53b18f5a9645c33013f44312f8bd1": "pcb_L3_s00004_defect_list",
+    "9e821d9d91a058cc018b7856f05b807598ed6d745c61278cbf041a9ea8eb6212": "pcb_L3_s00004_polarity_marks",
+    "f141d9ffce1d84df865bac4c396fde8b60231441a8dc2bf4c16169fc64116677": "pcb_L3_s00004_resistor_marking_R6",
+    "8da3b3add82e935d6917c888415e3e141433e2fd07b319d3b5251df69d823488": "pcb_L3_s00004_empty_footprints",
+    "c1a66c0fffd2dd456b4616344db7b3ae5211024b3065d1cde1c909ab9fdbe9fa": "pcb_L3_s00004_twA_defect_list",
+    "954b969f713ce437615410e0f66d19aa296d79b1fc43e71cff5e4103071b9c2a": "pcb_L3_s00004_twA_polarity_marks",
+    "5aef856b0c3d8a3980484aee286f135215a69bc0a345f857042236b7db12fce0": "pcb_L3_s00004_twB_defect_list",
+    "a1e9d9c4c2a69df14e72957283204c1d5e8f47e65e6e5906917246db93f630b1": "pcb_L3_s00004_twB_polarity_marks",
+    "548f87a26fc42bb3efbbba909335ab19c15cbc0f1472904fe687af30ff8356dc": "pcb_L3_s00004_twB_resistor_marking_R6",
+    "462638edec7783da02caff2762d8e8da70429dc95c680e5dbbf5cb9c06175399": "pcb_L3_s00004_twB_empty_footprints",
+    "48685f583a830ea307e78918262b0df784b556d3e2b528b46f9de4a2b790cf83": "pcb_L3_s00004_twC_resistor_marking_R6",
+    "988f86a3427cdf357bfc2c76ee115ca1440f9fb8058b02d70cc9d03dc43a8678": "pcb_L4_s00001_defect_list",
+    "f3c64cae210eb6ef35c0e39d3af9f42704ca855352e56c4e8d3657c09a3fd5a7": "pcb_L4_s00001_polarity_marks",
+    "1eb53b4141cea28c333acc7237652d6b755a304a68f88217c78b6afe26fe51dc": "pcb_L4_s00001_resistor_marking_R2",
+    "3fed3842ec4994a5365b7ab33533efbbf6786839ca7215ac7201b168a93dab1e": "pcb_L4_s00001_empty_footprints",
+    "638038c3c008b71d309d5e069c15ffe4ec0b0e2efdb3a000d6e9eb08470ebe2a": "pcb_L4_s00001_twA_defect_list",
+    "8482b9fe204d38fb065a6bf8fc68f3df30737a76e36f11eb6efce45cc0bcf15c": "pcb_L4_s00001_twB_defect_list",
+    "002ff27505984ae137f21fb0cf7f9dafe4546d7bc76708288edd97c6cfbb8677": "pcb_L4_s00001_twB_polarity_marks",
+    "87c1035c0b0d7d1594eff7aa17f8888ac31e2cbabcb82e513eab529da1511047": "pcb_L4_s00001_twB_resistor_marking_R2",
+    "550d375aeb8243c2d43fcb855e35671775b10db018231eb2ef06ec61f57ec78d": "pcb_L4_s00001_twB_empty_footprints",
+    "470016d9c9d5100ca8c82ba9a74ad0812b60d565b10f4d6c1d31bed96c029667": "pcb_L4_s00001_twC_resistor_marking_R2",
+    "5aac9a27459b1ec7336a389eb3c89fb4c23f0aa0001ccf68faf2c0f7ad91e3d3": "pcb_L4_s00002_defect_list",
+    "50f1b36265ddc85ac059134dc217b39f1f884382e5dd211cd94d19639edf4479": "pcb_L4_s00002_polarity_marks",
+    "4bbaaf4ff9994437d301f297b9a05615501215f68c4b2c0701b42e97c9aadfea": "pcb_L4_s00002_resistor_marking_R8",
+    "d7edd37863e470a9bafcd28f2d567de497332333e0fb21ddea34442c786b0967": "pcb_L4_s00002_empty_footprints",
+    "758026d8d224e568825ef3b6cbc54d546806aad978052c22afd8dd5f21a3b17f": "pcb_L4_s00002_twA_defect_list",
+    "84ea394a1e33519835f7857d6f63e4300d428756ce83aa9971d9b6c214a041b4": "pcb_L4_s00002_twA_empty_footprints",
+    "2bef7b7d88110b8a1e60d01b2698092e265bdfacfbb89e35571b4b1e73efc31e": "pcb_L4_s00002_twB_defect_list",
+    "271e43834a9dbd591387a3fde45a9c340dbbe2a896518630c7a486f9d01bc9df": "pcb_L4_s00002_twB_polarity_marks",
+    "9a8e18b07e982150c2e323c388c52c5d2d6b554bcf6c6e4bf0675ca528a4cfa0": "pcb_L4_s00002_twB_resistor_marking_R8",
+    "d1f0b082026be41b895ed3af6637ffeae9ed15ced59a6ec42a4fd073e6f64c3a": "pcb_L4_s00002_twB_empty_footprints",
+    "e6a770a3af55f38aa8525c61ebefdeddaec927576eab03aa659272c5d4968603": "pcb_L4_s00002_twC_resistor_marking_R8",
+    "0d19977099a39efd873d27e91c959c94f435015235055a3f88349080af640cc2": "pcb_L4_s00003_defect_list",
+    "d58eb8cbb963c3709eb8731b99d6cf48deffb615f291c9a3720ada34c69faa59": "pcb_L4_s00003_polarity_marks",
+    "8bad29f35b29b1ec5775e5db97c5dae8527d4245a47a563636aa0b2395cfb685": "pcb_L4_s00003_resistor_marking_R3",
+    "ea4dddcddc44a0f57a7cdbabb1d89dcdd3d9c64a7f626c567260177d272e40c2": "pcb_L4_s00003_empty_footprints",
+    "e27032e9e1e92712e811849ce55825ce06a997bc5518974b1f5d82f1512b6c23": "pcb_L4_s00003_twA_defect_list",
+    "a9b2b86c0f128e9b8ff9c0760a6c8d9d1c36604883d13637387224131949127b": "pcb_L4_s00003_twA_polarity_marks",
+    "34e79cc8a41222f1f66d0b4ea348433735569be08cbe289729037034574a92a9": "pcb_L4_s00003_twB_defect_list",
+    "2de072cac24573233cc5ab6691a437b31d861547d451e842fd03887a432e659c": "pcb_L4_s00003_twB_polarity_marks",
+    "0d26d2f9d587fe8a34622803d4a4fa88d34798372d113005e489cad45f1bc4ed": "pcb_L4_s00003_twB_resistor_marking_R3",
+    "1d5ab5a4b9c79e98445740bc35c6d0925583559e77f6a9fa2de64660d31c1fb3": "pcb_L4_s00003_twB_empty_footprints",
+    "31968994f8601548c9ae6451895e1b5ec42931f8ac60853f776965a9c36315c2": "pcb_L4_s00003_twC_resistor_marking_R3",
+    "41df9c1b594668713dd356ceb8ea0fa274232ec99a1f7a7be81057634b8e245d": "pcb_L4_s00004_defect_list",
+    "2c3f4bc04db54ed7633c00e2e0bc8e519e01396305f36fbcca525e3ccb613ff7": "pcb_L4_s00004_polarity_marks",
+    "1a288e6462ae85b0bd004ed7e82852e793b30e420aff0955cda0b2213ecd6c54": "pcb_L4_s00004_resistor_marking_R5",
+    "dcf44407b0778d93e3c84e8057a990fe87b6a015497502631f187510dc2e6923": "pcb_L4_s00004_empty_footprints",
+    "a69b61e1c41248f19bcaf9b65913599ab14fd4c01aa5b512c0b7144d8476d493": "pcb_L4_s00004_twA_defect_list",
+    "a4781c7150476f5e9843596bc875128e8e3e6e09b62169e2a2bc4dcf97399689": "pcb_L4_s00004_twA_resistor_marking_R5",
+    "5bf1a7acd7758db92c1e3fc9c3d070594b8a76988c852495439577ee92e8255d": "pcb_L4_s00004_twB_defect_list",
+    "22700719d6570a0b9aa942cfabb9fee5878ec143fbb0a482a9201add4dd7aeb6": "pcb_L4_s00004_twB_polarity_marks",
+    "53e9f7875dec3f26c5ab620a1ede6b6725092ee14c3ef7ff91968973dddef08c": "pcb_L4_s00004_twB_resistor_marking_R5",
+    "8fe63cdaca7b4b16ad9c8efc8765da9db819681cb0921a704bab9a9254247b2d": "pcb_L4_s00004_twB_empty_footprints",
+    "19bfe708897c23be11e27133c561be190223f09b86bd54d113b9688f45302e12": "pcb_L4_s00004_twC_resistor_marking_R5",
+    "f760c253a0503bda5abef3f2a7edc5f69c42ca514e5e17771968bb154a241419": "pcb_L5_s00001_defect_list",
+    "e3de594383bfc1dc4e306c79861ef51fb4a4b582673d7ae2f18b13e10fc706fb": "pcb_L5_s00001_polarity_marks",
+    "613fbcdf386f229b866ebcd2e76ea732430e3ca0099be46086316d4ee582815e": "pcb_L5_s00001_resistor_marking_R9",
+    "0c2de4b011340c6dbd66713ebc44e4851097bc9a0ca3bbc7f27581ede0598679": "pcb_L5_s00001_empty_footprints",
+    "ea50dbe0e04c470f5c7bd6757bbef92891059f0b45e1de71bb53fb533fc6634c": "pcb_L5_s00001_twA_defect_list",
+    "639eb1aa300119130096af66393aae456878afae6cb0240a475e1ba89e2146ed": "pcb_L5_s00001_twA_empty_footprints",
+    "2e82971a60b6dc1e4bf6c8918b8108c1d15734817c018a0683d592998b952b15": "pcb_L5_s00001_twB_defect_list",
+    "0f6471725fa6008848d904565a18569632045e15f9ce6b1ef310cd0da15f2695": "pcb_L5_s00001_twB_polarity_marks",
+    "605c6f61edae42a129196c1adc4af1f2b76a20dd8847e16bc986df562d93a0ab": "pcb_L5_s00001_twB_resistor_marking_R9",
+    "74caeb7f6aab09f362b84fe92c55ffc2dc934f57463b93058a8125d00aa8efbe": "pcb_L5_s00001_twB_empty_footprints",
+    "d0cb5927d3fc0271282e105fb49fa289de554733d9e2d68b120d5cd6f83c70db": "pcb_L5_s00001_twC_resistor_marking_R9",
+    "cce60153fd9ce304c39f5d1c33f5d7587756aa4a0b6cc2239378fb038e48e11a": "pcb_L5_s00002_defect_list",
+    "d3b6a160779dfe89050f3b4e09538762fa866b91669522aace40dce8681fc0a9": "pcb_L5_s00002_polarity_marks",
+    "6b73de43a97b280e2c9d0d4396f56cd40be7baaa05413f2c45931373720b3437": "pcb_L5_s00002_resistor_marking_R15",
+    "a91674bbe7d8aa9f878dbd966fe45a5b24a78a9d2a63161a0b680e4a0bdf3998": "pcb_L5_s00002_empty_footprints",
+    "b2cf06bc611f76f307377dcef542c33bd5cba9f0b2cf2d8c0ca123c791423c80": "pcb_L5_s00002_twA_defect_list",
+    "b894280a2def5af015f2aa6de197e20485fddade1135272a083c9f47260c6e96": "pcb_L5_s00002_twA_empty_footprints",
+    "e143be49a0c653d18de043343e56ed8f6f3f4d6d8eb4ce7f61a23ab482e8e3a1": "pcb_L5_s00002_twB_defect_list",
+    "4c3741dee14dae60bfc638e20bb4d49845d7cb11214e1e88fd7a0af81d098068": "pcb_L5_s00002_twB_polarity_marks",
+    "5e55fd45b0db366213ca4b460f21f05ddc9e4e510b2d62d26301c395145a2fec": "pcb_L5_s00002_twB_resistor_marking_R15",
+    "cae742a9667b83e43873d0a3beb6a3fee277650c19221d21c3fd9b3f2d5807f0": "pcb_L5_s00002_twB_empty_footprints",
+    "04b3191f098b720bbbed413ac08249e737f10885550d03ef2cdb167bff26491c": "pcb_L5_s00002_twC_resistor_marking_R15",
+    "86a8ce8873023a03dc434967023ee21850714b48934c5194b57600382b0f2fe3": "pcb_L5_s00003_defect_list",
+    "3bb796d26e47d031bd0ed57b77cec1b6736d10c53b2ac7d266a532ded30141ec": "pcb_L5_s00003_polarity_marks",
+    "20cd7e5cab8f81d58f3461e70560901a43a4d583f4ac86fb3f027e3becedb654": "pcb_L5_s00003_resistor_marking_R10",
+    "54052760b7dbc11ecde5745aa75c62927915956930384a85a9f37b84f227c8b6": "pcb_L5_s00003_empty_footprints",
+    "6c58d7524a7fefe09b073f93fe8bfa99b42f0efbf2d75ab93c49225fca81101d": "pcb_L5_s00003_twA_defect_list",
+    "a4fbc7c2ebfff7ac33a844d69c324aab3b16b7f760c5e1a67af0c31dce2fe8f8": "pcb_L5_s00003_twB_defect_list",
+    "c8663b31475e7dde236d967782acafa31b7a7d3a216881bd070e831977a9e70a": "pcb_L5_s00003_twB_polarity_marks",
+    "1c1aaa86a30a884f78d51a886e14cb880e17d51571ea8d3a49cee3266a06eda6": "pcb_L5_s00003_twB_resistor_marking_R10",
+    "d4a6d0a056fedf1bfd09af7984113f604797f4d541c0c0e045cb6e192e826220": "pcb_L5_s00003_twB_empty_footprints",
+    "597cf3013622663e7532b132459de530ae73d1b67fdb8dd8e78bae06a0597d10": "pcb_L5_s00003_twC_resistor_marking_R10",
+    "9bf88202692695760c4ac5a63c1de98d5d8be53eb42777093c276b1f5a5de38d": "pcb_L5_s00004_defect_list",
+    "207834d032425e82640b94644daec1be8c4d09cb8195942a0be6f69d917cb916": "pcb_L5_s00004_polarity_marks",
+    "1513223a99442cd837f018621731dcfc85d0c2b6863dd66c192cddd535f95404": "pcb_L5_s00004_resistor_marking_R11",
+    "b382d2b9cc870c75730923c2d2bc7468bec9d4175adca957b672b40613dde9ca": "pcb_L5_s00004_empty_footprints",
+    "476c5089c4d44f2a6427f81cbe683081b56e1a6a03341ef7370ca3be69dd8d24": "pcb_L5_s00004_twA_defect_list",
+    "171beeaa2338a8f49fc247bf7bdfb528104892154e31c12fbab88b7cbba61834": "pcb_L5_s00004_twA_resistor_marking_R2",
+    "54a7732c265cdd587d3999e2bcefa0cd443c9364c665c3e7d211cb7f7bf41653": "pcb_L5_s00004_twB_defect_list",
+    "a412ccec52618ee61b82898abca84d86726243b4361f3ed6d84711153bd15a92": "pcb_L5_s00004_twB_polarity_marks",
+    "934a3e98af97263344fc9d0f7cfecd981ed85f2073e8326b41cdd253187d3470": "pcb_L5_s00004_twB_resistor_marking_R11",
+    "35fb997c2c209e4369c14b4e06f8d4f491f8330aa2ed49e105937e6d25338233": "pcb_L5_s00004_twB_empty_footprints",
+    "00ef5eefcdb2620187c908be7b30227f73eef9898dd674beeb9417df58d9d8f9": "pcb_L5_s00004_twC_resistor_marking_R11"
+   },
+   "state": "fetched",
+   "create_reply": {
+    "name": "batches/q8ih5jst9kf893klyrxa16jbhk8xa9bw56qa",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-3.8-flash",
+     "displayName": "vtf-exam-gemini-3_8-flash",
+     "inputConfig": {
+      "fileName": "files/pl2arj7i3i4u"
+     },
+     "createTime": "2026-12-02T04:40:59.460264577Z",
+     "updateTime": "2026-12-02T04:40:59.460264577Z",
+     "batchStats": {
+      "requestCount": "214",
+      "pendingRequestCount": "214"
+     },
+     "state": "BATCH_STATE_PENDING",
+     "name": "batches/q8ih5jst9kf893klyrxa16jbhk8xa9bw56qa"
+    }
+   },
+   "checked": "2026-12-02 10:25:21",
+   "answers_ok": 214,
+   "answers_failed": 0,
+   "cost_usd": 1.1802
+  },
+  "gemini/gemini-3.6-flash": {
+   "job": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt",
+   "submitted": "2026-12-02 10:28:53",
+   "n": 214,
+   "input_file": "files/6xukvpv4z1h2",
+   "keys": {
+    "7514fff0785d3ddd45fa481d4c8c05726eaa7fa95df3f4e7137ec3cb5c8b623b": "pcb_L1_s00001_defect_list",
+    "e37cae9422e1a79aed4a84eee96bb67e8f52abc504f52e911889f18884161908": "pcb_L1_s00001_polarity_marks",
+    "921f0f2eda1a964287393f63deed737f3852e3f6eb0747611a58fbbd12197acf": "pcb_L1_s00001_resistor_marking_R1",
+    "78b0ee364060b814d09fd6fb5046571d0031aee76318852e2faf6501003c200b": "pcb_L1_s00001_empty_footprints",
+    "15dd850137eb8c0639bec029d48d6e99b798b58808c60598123d45c30ff6b234": "pcb_L1_s00001_twA_defect_list",
+    "06576be7f550aaed17165ab493dcb811ce18e6295e2a371ec903e014eeb32413": "pcb_L1_s00001_twA_polarity_marks",
+    "a89962e8b34a94ed584407f607557c54849afebc30f62c9fa30b07eff70e9e1b": "pcb_L1_s00001_twB_defect_list",
+    "9f5a56b5032fa0d18b897a65fdfcc0d67a2d4e4769a4b1cfca75a1d36bb06793": "pcb_L1_s00001_twB_polarity_marks",
+    "a70e4469c5b6ac8276f1b576ef5df2d1157a4b29a994edf8488253b6b844f0b7": "pcb_L1_s00001_twB_resistor_marking_R1",
+    "911e04c45e399713b8303320c11b653c3c1d1ea8cc2319f831b9433c0c706934": "pcb_L1_s00001_twB_empty_footprints",
+    "ae20810fe79dac041c6a3880d5b5245c055196e14a1c01efdf9bae885b957716": "pcb_L1_s00001_twC_resistor_marking_R1",
+    "672f6dddabb8e4aa97fabdae7bc9e241cfeb636bd1e071638e1f8c4dccbf5ab6": "pcb_L1_s00002_defect_list",
+    "47f10594406f5f33f95894d6b2f0e89b5bbfac7b6d942e82bc1b30ffc6b32fd1": "pcb_L1_s00002_polarity_marks",
+    "845c46dff1f19e8f4685da121c150b1078c8a5e0730cfc25ec4f26e73440749a": "pcb_L1_s00002_resistor_marking_R2",
+    "a2b3fd156b337837e50c7247fcfb3bfd1241e13dae7f99ba8701fec6cf163f5f": "pcb_L1_s00002_empty_footprints",
+    "23466fe88bf22ea315c6a8ef3342e605fd5e90199fad4863a68df75fc5404d12": "pcb_L1_s00002_twA_defect_list",
+    "2faa2860f13c4c4990023825eb868cc6b0616905c466ca2505656e71a48046f6": "pcb_L1_s00002_twA_empty_footprints",
+    "21782598536be88f0a7b73b09350ee03628239fe61bee4495d5e8f43ae5a9ec8": "pcb_L1_s00002_twB_defect_list",
+    "74c6e66decf32e77ae615cd8943a8ff88d47350b465995ad69f95373186fc95b": "pcb_L1_s00002_twB_polarity_marks",
+    "27000077fe2bf4b379d199fdcf1aa340601375905ebd438e880fb8761b5f3300": "pcb_L1_s00002_twB_resistor_marking_R2",
+    "a853491b131e4092a5aa00e6746532347422f20d4d63af77e981bd33c57072ff": "pcb_L1_s00002_twB_empty_footprints",
+    "33a79b2ed5aecb6b445e446b241fb6b280a76b0e164005c4a184972ff1f144b6": "pcb_L1_s00002_twC_resistor_marking_R2",
+    "dfb0d46f55c7f27c480e0b53d4dc363daeb9a232657003bc40e12fbbeadd83a8": "pcb_L1_s00003_defect_list",
+    "d8bf77cb9a1bd8fc832302c219677487018ff795554b7bc89bb5ced45a749d64": "pcb_L1_s00003_polarity_marks",
+    "d17875065ef0f595c288f79332d8c6ed5ab0a7d251cd3d8059d6993e5e2c9a20": "pcb_L1_s00003_resistor_marking_R1",
+    "aa2eab7311a031d46042bb0755ddd797e39aedd6743900fbfc402d0599b65c72": "pcb_L1_s00003_empty_footprints",
+    "270a55bc20d2fbfd9f2e810bdc626915c39ff9de188d7e8852fa5bd9089dc5db": "pcb_L1_s00003_twA_defect_list",
+    "96aad57c660ed4a4df88636f09f60e1b3761ed5e19ce9a22ba3c826b968ac524": "pcb_L1_s00003_twA_empty_footprints",
+    "cfcc453c1a5dd8b36334cd0f3d8e0eaac8600373c6a4fd90305a263146d0f6c4": "pcb_L1_s00003_twB_defect_list",
+    "78c03e1f31fcd5b6086a185f28b93d65c01b16714c8f722ce33aba8be8252d85": "pcb_L1_s00003_twB_polarity_marks",
+    "58d7d34cf7db077083fcaaac223efdb3f94d95e6b0c3924e679a9ac9dfbe5a9a": "pcb_L1_s00003_twB_resistor_marking_R1",
+    "60111df8dff09c1b5680a09e23804f9797a79dcfd0388a9654d43f4ffb4fe2b5": "pcb_L1_s00003_twB_empty_footprints",
+    "1e2d69de094b6bfdd77ecbedde72b4b2d18720e488e0109b0689ca072c4cc8ed": "pcb_L1_s00003_twC_resistor_marking_R1",
+    "eecd23b2b251654e34e481df0e76797c049149f91ba58c4ce1cc14c40b086b69": "pcb_L1_s00004_defect_list",
+    "3d2b26c47a7f22cc3f71f78befa5cfb7419604122f87c278ed2d9a851ccf5401": "pcb_L1_s00004_polarity_marks",
+    "313213a7ddb324b3cd93d3f7ac8bf6a0e09d8f9ec9a419dbd7614706f64dac3e": "pcb_L1_s00004_resistor_marking_R2",
+    "4a461858778f97310b56ec347f54dde342e9594ecb4ec8a5a0087e8d25b11e54": "pcb_L1_s00004_empty_footprints",
+    "9edf5d9c05be64bd1cbc8fdc4cb38daef42193cec6501c8d968a32246f8e1825": "pcb_L1_s00004_twA_defect_list",
+    "13d571a8c534b904ddeba66c63f6779b5e738c07bbe4b4cc94cf92cff22c8b45": "pcb_L1_s00004_twA_polarity_marks",
+    "275808d17c0f0c73e187f9cc094d7cdd792379e3d6b0df9074f1ac9f5fb725c6": "pcb_L1_s00004_twB_defect_list",
+    "6f4bc883f74e88da31f5b62876010b63cfde21fbc9d88ef0da0f6228d6feb0ca": "pcb_L1_s00004_twB_polarity_marks",
+    "774e622281e22d124742874d9f10584950a0837a965e65cbaef17fffe6e9c6ab": "pcb_L1_s00004_twB_resistor_marking_R2",
+    "132c4f0cb6b80c5a3ee3d79f3893229b9ba797ad5c1737a554495ea2b2e5ace9": "pcb_L1_s00004_twB_empty_footprints",
+    "d13d1c6fb22c164f81bb4601e5c0e9b044c63b3dd4460b4067b49a4520f43829": "pcb_L1_s00004_twC_resistor_marking_R2",
+    "2c0cca35d1df7df7a89f650209c31b487ce1e331bd2ff8a122ccf8eab740f18f": "pcb_L2_s00001_defect_list",
+    "d6b98c3d0438efc09827a2207df607123bdc5119b7f74edbbc94c5e260ed4480": "pcb_L2_s00001_polarity_marks",
+    "4b0feca5af4f735f246f07d98af4f5b2e538bc2850d65ffd48257fa83ada4694": "pcb_L2_s00001_resistor_marking_R1",
+    "1753ac42e547ed7ec2cf34cd83792e24a2f72e99daf1da58f6fa4ad4cb1f57ce": "pcb_L2_s00001_empty_footprints",
+    "b0857070a2ff52b42d2fe9b5b77b0eb51f754ef6aa7c94aa7e1fb0c12b18153b": "pcb_L2_s00001_twA_defect_list",
+    "6d1591756b32a4264f41d42c107b1a264062e8fb586ec0ec312aae64fe82ba5c": "pcb_L2_s00001_twA_empty_footprints",
+    "37e2131c68248177f1146722dc697174265807cb5ea5bf348396b268f21ba763": "pcb_L2_s00001_twB_defect_list",
+    "5ff1a2de2472af330257f5ceda3d85938e9492ef97e40259dc71b9ce658dc2e7": "pcb_L2_s00001_twB_polarity_marks",
+    "7ac1396413aa93cfb909aa1f52fc12ee9d375554c38296e1c899d00a02fdcebd": "pcb_L2_s00001_twB_resistor_marking_R1",
+    "aba30734de695677e080a0f53599458fb78c4f1f6807c7c5e36e8dc9c68d420e": "pcb_L2_s00001_twB_empty_footprints",
+    "ec6b2af3b2af831bb1269da20fae209e98c023313b36e9ed3df4c0f9f1b2b6fc": "pcb_L2_s00001_twC_resistor_marking_R1",
+    "6cbf3065fb6a603c8a1e38dbcc3ede101825287a8aeb96e7365123a41022ad23": "pcb_L2_s00002_defect_list",
+    "02ecc8e0c43c9378a096135f4222f2cf36fb7b45cc04bcf9e27c123cda95aa4d": "pcb_L2_s00002_polarity_marks",
+    "bedd2e9517a454383d0771b34a9f740128ed157e9a7c2772297844262152f50d": "pcb_L2_s00002_resistor_marking_R2",
+    "72aea25eb18f9f50dc3a74a5895e4f3aaf6e4ecfc62cb42ce1a64abd769073aa": "pcb_L2_s00002_empty_footprints",
+    "642bd4b20881a5d679d148f55345152421f4d27e53b8de1730058964be4fdc75": "pcb_L2_s00002_twA_defect_list",
+    "347e6907bb3ac66970fbfe554d3768cceab8a2f8bd9dc0513cca4addf7a35bb0": "pcb_L2_s00002_twA_empty_footprints",
+    "c90fdebeed2f70e027cfa2464208c845bd8999b529b02fedf3443e62fbfc6d9e": "pcb_L2_s00002_twB_defect_list",
+    "941e9c86f5ea2dddbd09df842e5bf0a01cecbb662a7c3cd5dd327f6f0499031d": "pcb_L2_s00002_twB_polarity_marks",
+    "c04bcbd8e68638ca27f0d3f73a0275f0151cb6e2631af85521d7f3de46cab20f": "pcb_L2_s00002_twB_resistor_marking_R2",
+    "465caaf9a2c96252e2be3feeaae72749b67cb5495554f22f797facf47d30ec1c": "pcb_L2_s00002_twB_empty_footprints",
+    "9a6fb0d9bd009468be24be131621c1edc74d26c9ac76f71bd3f12448fa8cb848": "pcb_L2_s00002_twC_resistor_marking_R2",
+    "7eae31ee5e9acd1c24935a86fd1e7383ba9091f3a6abdbe1e2e942a529e396b2": "pcb_L2_s00003_defect_list",
+    "5850f8004550509050ae4aa51dba33a64b1a98bd84ce0f0d4035e3365fda1bec": "pcb_L2_s00003_polarity_marks",
+    "f388c68253c1cee2fbce8b2d958f3ad180e2194dedc7b007985344dc2c04b394": "pcb_L2_s00003_resistor_marking_R2",
+    "d86780e16bdb0ab9e82e5ed4cc910169f72d63af77b08c6f1b0535421e5af39d": "pcb_L2_s00003_empty_footprints",
+    "45e384a57689f3f5933d1b92f69339028d2d4171e61b6ab4a4b9b87d142b0539": "pcb_L2_s00003_twA_defect_list",
+    "d46e17589b2a85b95bacbe56f7ed891bdb762a0f06105496855eb8776caca62c": "pcb_L2_s00003_twA_resistor_marking_R2",
+    "07057dd1e8a11fc050136c79b6e0d882e37e2c462a4253de2861995400ecc7ab": "pcb_L2_s00003_twB_defect_list",
+    "ac591d376cec2ee47bff1b2fe93c677d98806560e72c445239407b5b08468038": "pcb_L2_s00003_twB_polarity_marks",
+    "a0181f366d435b3b1038555c436bc7967dfd0c24c60c0a5fd96ef7a7d77ccbb5": "pcb_L2_s00003_twB_resistor_marking_R2",
+    "55eddacb5eb0f7e362c577c58a6fe4ef9d9eb6a812adc6c4fd30a8d3e182e68a": "pcb_L2_s00003_twB_empty_footprints",
+    "ab3e2c1ce6d8cdaf7c9770cb1395fe10eae5603031dec1d82a62c66890dba5e6": "pcb_L2_s00003_twC_resistor_marking_R2",
+    "4229504185cad503b70664fca5e52bb1b57cc35ba9478c29093cff649dc0d5f9": "pcb_L2_s00004_defect_list",
+    "2a3d3094f0d880d5a0e4fbe91f61cb34e5f2e4d7d3064b1f316f7448f3c46e5b": "pcb_L2_s00004_polarity_marks",
+    "0f71c44799411d79944ff10a6c07723802c9c4409bb5c439f0342a13ef070667": "pcb_L2_s00004_resistor_marking_R1",
+    "d382851645f02fac9ed85c0b5edccb3d316104b654e20c7815420adbb36e5d95": "pcb_L2_s00004_empty_footprints",
+    "0c94ab645604b0c40108570c3f9421522096bed32e27edf0c401085e6eec4e6c": "pcb_L2_s00004_twA_defect_list",
+    "61a7c9ac98a5aa1ba48864c3d334cc1e3b56bdc4f46ce112a52e8f518cf3cce2": "pcb_L2_s00004_twA_resistor_marking_R3",
+    "043f76fd8a6cb6d566ecc7f04c422be09de520988e6559709c77454bf157f04d": "pcb_L2_s00004_twB_defect_list",
+    "d4fc77dc59b1ad47dbd12b9de5f92e2e1c9c518cf72bffa4f9a7c300e99aeea3": "pcb_L2_s00004_twB_polarity_marks",
+    "26d8b5ebfe0df16725e3175689cbc1599b836d35f12e78505ac672efd0bd6d6f": "pcb_L2_s00004_twB_resistor_marking_R1",
+    "2361ef8b6541c4b6f397e560438b94ff43f15af391d466c85fb095202a1ca9da": "pcb_L2_s00004_twB_empty_footprints",
+    "afe7a15a40527fa1904686243c77a7a407bb7414f59cd15bcb867f7dccc8a3ba": "pcb_L2_s00004_twC_resistor_marking_R1",
+    "b282f32079d0d3082cef5eb8a2b2b24ebb1bb1666090de1dce9c31b169d6656a": "pcb_L3_s00001_defect_list",
+    "19b8836f83c000b7cc2636fd61cb2cf332fc1cc419c13b946bddd2f2eedb703a": "pcb_L3_s00001_polarity_marks",
+    "f13bf5e68e1f7d3f5b770da10c77ee919276148769dddb8e4a85a723d44ce98a": "pcb_L3_s00001_resistor_marking_R5",
+    "0b2468f30a174ac343f2210b556a5401d180db6b115cca8739e95ed660f119ee": "pcb_L3_s00001_empty_footprints",
+    "5b58d09ed5545b586193569417f9fe6f3e66b21cc0f29b9b3ee5e97c5d745d02": "pcb_L3_s00001_twA_defect_list",
+    "b021517da91f0c531192ba7e59ffd96482de3cb369f230d13c0e3f9a25fed9e3": "pcb_L3_s00001_twA_empty_footprints",
+    "5fb49b9b628ddf165c4b1b3e74d5dab4e84539171f60fb2b29a1cb3d10ddd0f2": "pcb_L3_s00001_twB_defect_list",
+    "8687e4107e84e936dffb1fbc1dc2b0485dfb06cec15bf4723cf9079afc271f35": "pcb_L3_s00001_twB_polarity_marks",
+    "5092b2ae4c54ac31be34bab0bd5e6a363f61341d616b696ba9b61621e2c121c1": "pcb_L3_s00001_twB_resistor_marking_R5",
+    "911e61cdadf28bc9611823ece756fd38b1df77c727c897e5a2b906add900adc0": "pcb_L3_s00001_twB_empty_footprints",
+    "3de80b774a72c078e0f8926a0d14099ea2b9b21bff5803b630b28b4900d26593": "pcb_L3_s00001_twC_resistor_marking_R5",
+    "6e4873d5397e1c4bf94a66c77b4f05f5f582ca55877c66e9c53e4c3fb381919e": "pcb_L3_s00002_defect_list",
+    "ef54bf67ebab57fe465854936f689b798e51ea106014c78e81d487d24cc5eae8": "pcb_L3_s00002_polarity_marks",
+    "6ddabf0bd3fad3b618fcc664fd9077d7ab3d7b99ff73f115c0b5ae4a961aa3b7": "pcb_L3_s00002_resistor_marking_R2",
+    "af829d0dbb68b3f6cd7ade0b54eddda3f03823a624e54b66ff41d04630c0fcd9": "pcb_L3_s00002_empty_footprints",
+    "e4de473761264fc2deb0aaf060c5172e20882ea7b57efca3188422b81d11b577": "pcb_L3_s00002_twA_defect_list",
+    "0cb7d4af05e4ba400566464f1e256169547a3cb845679feb30a5c5d3201988b8": "pcb_L3_s00002_twA_polarity_marks",
+    "7e01b53c7ed636c6bb8ce93c307f3cc0f956101ada977595fdaa7650ec1eeb14": "pcb_L3_s00002_twC_resistor_marking_R2",
+    "caf569d17e5b85d22b3a2f6f9ca5c8edcf6d6596548ca24176e7eece394a1fa8": "pcb_L3_s00003_defect_list",
+    "ca2bc51797b8aeba014f3d49c39c44c434646da37399d8fef06932e57616dc5b": "pcb_L3_s00003_polarity_marks",
+    "6f8b001d2a8ac0706d81ff2b78f6d44892510e353e339dd21c00594f3d53f7e0": "pcb_L3_s00003_resistor_marking_R5",
+    "3515ce681e17c72a06233838b702fab61080ad54adc472d649c08fd8a82bee13": "pcb_L3_s00003_empty_footprints",
+    "b3ba4f03263240ef2b5f65fe4f61983bacbc5ac2b95fc045b899328440a3edd4": "pcb_L3_s00003_twA_defect_list",
+    "7cb5278465862ed1d09a6f9b721d674a22a139379fe548c1c1058c4bbcd0fb39": "pcb_L3_s00003_twA_polarity_marks",
+    "7e4e829d0f5f5ea93f60bd9dc4993c11c9351e7bca37ec5583a177c1b35f6820": "pcb_L3_s00003_twB_defect_list",
+    "266b63870bfca31455667ea8e2d2aa612cf963b2d90e969b38868045ab4186b0": "pcb_L3_s00003_twB_polarity_marks",
+    "770bef2db0d0863afcdd67bc408f80a6a61c9823c0496dc70b01e454592b5c53": "pcb_L3_s00003_twB_resistor_marking_R5",
+    "0e6a899875d496c92d1966aa2301f53e34f6d6f39a3f948165d803cb3e01c5c5": "pcb_L3_s00003_twB_empty_footprints",
+    "c0d52babd7e3731e0b800096d1048b3797a6fd02ab4b08c80e4c91944f1350f5": "pcb_L3_s00003_twC_resistor_marking_R5",
+    "859c04d39b588798c340f06a28385866e399c7ccc6e925d94fc4e8f23156c867": "pcb_L3_s00004_defect_list",
+    "41bb2b2086e90afc4c5cc0dce35b5cb6a4c3b32b00070a18a2793fa81b6f0241": "pcb_L3_s00004_polarity_marks",
+    "608624a3fb10083f7088cd059ad105509e55ea8b2c4bb487ab9f0ff695066553": "pcb_L3_s00004_resistor_marking_R6",
+    "d68ff2a75a78015283bcee55636cd0dbe79c73b08f67eb0284c37eefac3aaf4f": "pcb_L3_s00004_empty_footprints",
+    "04e207ea78ad125743d158a8f06a24e44fbfa420d3c0a94750512083e277043b": "pcb_L3_s00004_twA_defect_list",
+    "d1b434b3665dc5adfe6895811ba494a363e4e7175bcd435787910a9946973d6c": "pcb_L3_s00004_twA_polarity_marks",
+    "0628558d51dd74f820539c60378da17e8027b34ada91638403f192eba22ebeed": "pcb_L3_s00004_twB_defect_list",
+    "48a370f13c9c14cb5a2eccf6954ed9af409eede8d40d22d05f2f95cdb50f51d6": "pcb_L3_s00004_twB_polarity_marks",
+    "dfccb3613e36a1943043b80c55b23b526ecc2942415e29d9cc857e024e498bd2": "pcb_L3_s00004_twB_resistor_marking_R6",
+    "11a773a5c42da640ec53621b3319007ec6768f0e57bef21bc368c2704b9b1ac6": "pcb_L3_s00004_twB_empty_footprints",
+    "dcd815f02ba2e95e95ca05329277228115ffba233350097e42e0fff4d8a0ef38": "pcb_L3_s00004_twC_resistor_marking_R6",
+    "6401394f003c70bf4a064f08648cc3517ea5728bc671a7678dc559d5de3e53fb": "pcb_L4_s00001_defect_list",
+    "fea88ac598fa811507a94d672904352ebcd1bbe34fe876c9318963cdd3a3a28e": "pcb_L4_s00001_polarity_marks",
+    "578134040fc1026f05e20fce8320268436632c7075f25ffb8e74d2fb3745328e": "pcb_L4_s00001_resistor_marking_R2",
+    "7f34884fa33990cfc914142f0c2268c47341a91893f179c4ede6dc4be1858998": "pcb_L4_s00001_empty_footprints",
+    "7a5e60b0b2934e03957bf30d0c795b0b045dd8c445a5dfb3053d29570529e2e2": "pcb_L4_s00001_twA_defect_list",
+    "9996d6c45a25be2e840bc82c9e87d32e3d2ef8a4f8809759acc3d6fafb2b0108": "pcb_L4_s00001_twB_defect_list",
+    "07728218d4d149a351d8eae60b279d66cd039ab23455ec37467f50b20fbf4429": "pcb_L4_s00001_twB_polarity_marks",
+    "801d3da73ded599e04dcb675c5e8049b02e4182253c984f7075c999351ce3c49": "pcb_L4_s00001_twB_resistor_marking_R2",
+    "b04f1c56a1f0afe343429a5f2a9728fc29ca0de5664b21efbd1c53f6a4eba119": "pcb_L4_s00001_twB_empty_footprints",
+    "3c4076d358c03ad301f8c4b6799e5ffd30df3b43f84e117c60dee526924322f5": "pcb_L4_s00001_twC_resistor_marking_R2",
+    "7d50b4676710e8e55aafecd5f3e6564fb54d40bb7bb0396198feb96dd6c72f2b": "pcb_L4_s00002_defect_list",
+    "20a7e4aeb64120251b9ee0d4c6be7a2a9e85912d12d7ae049feba24170539ae6": "pcb_L4_s00002_polarity_marks",
+    "0dfadcd38dddb33209bf24f1cc2facfca5c8253bd439d175ee42cc364cf33ce2": "pcb_L4_s00002_resistor_marking_R8",
+    "bf006d02116fcac001712846510973ccdaf7e7cca57c8678a981036128b8d225": "pcb_L4_s00002_empty_footprints",
+    "63cc4cbbfae3cb4462bfbd7ede017b668fcecbb09da2ccca7b702c9c10323f85": "pcb_L4_s00002_twA_defect_list",
+    "cc8cefe86a77ea12aeb48c9445c21de48a633c98edc517bb0d574be81141b27e": "pcb_L4_s00002_twA_empty_footprints",
+    "61f93a841669fcebd3ce46c4484fef692939a03ff7addfa002bf6dc6dd4db724": "pcb_L4_s00002_twB_defect_list",
+    "cffcf5e485abf57d608024f9f608b644f8d241217b08730d717a64299cdf515d": "pcb_L4_s00002_twB_polarity_marks",
+    "a6ccf5887cf1c196c95260aad7d363d67573523481fbc1cfa6883736c31ecc97": "pcb_L4_s00002_twB_resistor_marking_R8",
+    "2eeeac7f049a3ac7244bc0ed119e722517f8cfadb749f113569b33852c4cd818": "pcb_L4_s00002_twB_empty_footprints",
+    "b46ca39610732e2f25b0bc55c507a7230db4edf965daf36654ccdf1af747aac1": "pcb_L4_s00002_twC_resistor_marking_R8",
+    "e458dbb293ff33719a5a93e6d7dc61064927f1001ff1087c1854d892edf3965e": "pcb_L4_s00003_defect_list",
+    "e9e8b2e2a1e09dbfde50916202a3fc9504201ad76e6a1d41fc7cf13f4d62cb6f": "pcb_L4_s00003_polarity_marks",
+    "b61a602b0c54087d9284c4a4eecb013dcd9cdf303f9f2d906533d136cec6beb7": "pcb_L4_s00003_resistor_marking_R3",
+    "b9da6c8456ca670fa375f0c4be2c1ffcaf2ac7b78af6a2631c14e2e4b34d7d5a": "pcb_L4_s00003_empty_footprints",
+    "5686cb9346d73d02b2707b2852173e29350c4c0243a115d39038e5d9db1e260c": "pcb_L4_s00003_twA_defect_list",
+    "3eec4189b343bb2f95825edf131462b10f2a7ff994efdc3f5e757f88866996ea": "pcb_L4_s00003_twA_polarity_marks",
+    "a01285da809f00d16470f0df7161d207e6a470f1cfbbdc85a1a79414d0002d59": "pcb_L4_s00003_twB_defect_list",
+    "4fd930638f31f77d2122a79c7242e8f8eed23e33a48952fc6e22e314945651ee": "pcb_L4_s00003_twB_polarity_marks",
+    "9ef893bdc0108a944af1128c06dd1d60204909168cb3c2ec42e4acebd60c2a3d": "pcb_L4_s00003_twB_resistor_marking_R3",
+    "c8a278be537bb1fa164802e1807a995ca99f75e4a8d3d154c992d7addf635d6f": "pcb_L4_s00003_twB_empty_footprints",
+    "47081b937d970ce316c621371f7c2a3be69caa96e03000f6b26205a273a633ea": "pcb_L4_s00003_twC_resistor_marking_R3",
+    "86ab4eed35e92f7afda4e63d66a41613a393d4bfed21662d4289033a2057e734": "pcb_L4_s00004_defect_list",
+    "a75cfd6a9703b041eab225975bbe4088f89810ba80c6ef0c1bdb1173e29c80a0": "pcb_L4_s00004_polarity_marks",
+    "cd03ef147532ac9081bb3eef27c62cb7c353c14f2efd53fefe38e56e89e28fa6": "pcb_L4_s00004_resistor_marking_R5",
+    "a17f701a85908e2057c9ea91e67e55b7e81bcadeac82e9325f368fcb10f805b7": "pcb_L4_s00004_empty_footprints",
+    "4ee0ac4abe6cf012591ee416fd1a12aa7b9dcb989af4b49c24ea5db2c848bb7b": "pcb_L4_s00004_twA_defect_list",
+    "2955b8c809e57774fcf6721e229b505b4ddafc772b16514394fd9456be2f7583": "pcb_L4_s00004_twA_resistor_marking_R5",
+    "acfabadb204f7a1a25ca7169cd82c298e357e2db39721b7213c60a2a41e94dd4": "pcb_L4_s00004_twB_defect_list",
+    "e7ca370c93ea0817e403de1b1682a7bae17058345235061d0e9a05421f91613f": "pcb_L4_s00004_twB_polarity_marks",
+    "fe4f86a41b41de8aa88ac4947c94795c8255ac510348e6f062989f12e463f352": "pcb_L4_s00004_twB_resistor_marking_R5",
+    "3a29470103fc5c8ba057d64cc4a1a67a5f5064f7897eec3514bb60f81de9f305": "pcb_L4_s00004_twB_empty_footprints",
+    "c8162a94f82befb08f7a7d09024fa6bd9ba897f04c1dd5b276f5c2f274c97faa": "pcb_L4_s00004_twC_resistor_marking_R5",
+    "f972f5d0826934b5e244ff3c90e746dc66fe15ae0e0cf9e85022d96265c29fc7": "pcb_L5_s00001_defect_list",
+    "46e7710f17cee3b18961f9221a908e057b98a988d9fcaab94a65ee775c375e6a": "pcb_L5_s00001_polarity_marks",
+    "87549af04e8400844014ec57e70259047673b81bc976094743c78c8be8893024": "pcb_L5_s00001_resistor_marking_R9",
+    "fa201a9169deb8d1bb77f9b5080dfa729e298f4631c95d30393b0deec4433ba8": "pcb_L5_s00001_empty_footprints",
+    "e9a536f76f5aa6f91cc57e5c57aa8caa840c8ef3f2711ec6d298fc1f92d52264": "pcb_L5_s00001_twA_defect_list",
+    "5d33338663d886200868883732d9c2d316d58348b3e99c44e0adbfdda5f2937c": "pcb_L5_s00001_twA_empty_footprints",
+    "b3b8122655f6f376c5a0cf38c52870b77eee469deca064b8d7ca13917c479687": "pcb_L5_s00001_twB_defect_list",
+    "e5e636e14f1e4b2bf4426cb8c104a8e3932600f5bf0e726f07abc3c3f62556bb": "pcb_L5_s00001_twB_polarity_marks",
+    "00eb793173539ae8d5b4a23adce00a2225c801f5d946ab955287365773fd3634": "pcb_L5_s00001_twB_resistor_marking_R9",
+    "a0456c2a004e89b0c5e1536fecbc23ce06dc4685f71c5552685e189a5ad023fd": "pcb_L5_s00001_twB_empty_footprints",
+    "661fcd1a6434628ef61270f7d0a918fa44020949bc33c4214c4691d90e77c54b": "pcb_L5_s00001_twC_resistor_marking_R9",
+    "b9c30e199b23d05d948671b2e581dbb2536017f75291ac342af804e19673a66b": "pcb_L5_s00002_defect_list",
+    "198527369ceb3db33a22bda01b9f53bbdfa1a35ada162a9419f685174ed4c744": "pcb_L5_s00002_polarity_marks",
+    "b6b8edc6cac2fb3615adb808741e2adc411cf068d36e82129ca772f7483f0122": "pcb_L5_s00002_resistor_marking_R15",
+    "54fd7faaf9ec22e59c5260c72bb6c58d7aca0977ccf76ac1c15e03988e18d607": "pcb_L5_s00002_empty_footprints",
+    "1a135b4405717147646f2d5bbbf8bb66f27c42bd4eb7485d79f30181dc83686d": "pcb_L5_s00002_twA_defect_list",
+    "d141c68c97b2db4dc71669b3b0d470e11de3f5e8289e94b6a5472445a0e5958a": "pcb_L5_s00002_twA_empty_footprints",
+    "c4fa28e8a5cd05853b1985c6c722e608fa3bb5baae00b40af6dc27b968e3628c": "pcb_L5_s00002_twB_defect_list",
+    "fecfbf24c066182f123ba35ba8623b27bb68ff9ab69a943ef493a7de767c9486": "pcb_L5_s00002_twB_polarity_marks",
+    "34ecfc0fd6a35caaa969fb2f05dfc7320c3f8f64f461002027c9e84f1358b9e7": "pcb_L5_s00002_twB_resistor_marking_R15",
+    "3564ec64323fc78315e5ea55cad480ff97cdf648e4568afe9e59b9590b5c5231": "pcb_L5_s00002_twB_empty_footprints",
+    "cd4a337295a08c6fb4814a69661cba4eedd30d00469ca2c269c75a5d0f33ad46": "pcb_L5_s00002_twC_resistor_marking_R15",
+    "1833ea6b262ee1522c89117f0f659eb8cc1c5a9a5a603f52783dab1062639509": "pcb_L5_s00003_defect_list",
+    "bc126e5a9b44ef071dc6f1a595d15d6020be2e3e68b3691b3b5b75098d9dd35e": "pcb_L5_s00003_polarity_marks",
+    "dae901ca1b3f0638a57733f2bf0bff2dff80f5b04be5d63101faf6bee8f1ef24": "pcb_L5_s00003_resistor_marking_R10",
+    "7d9f56f3c71481f99e63e60e165c60261c89a707fda531b3b7694d86579e6620": "pcb_L5_s00003_empty_footprints",
+    "57cb17b9f73c94cd9fb98523e793c60ccb761af7bbc88d9ea247f829cf9c3250": "pcb_L5_s00003_twA_defect_list",
+    "961e1abda94baa3758c60ab88947d227720b9476cb6658885866c7a023892dfe": "pcb_L5_s00003_twB_defect_list",
+    "7dde59d6d42bed9ea4c7ad7c9f277eeebb8f4624bd28e6558aeae9df42efc967": "pcb_L5_s00003_twB_polarity_marks",
+    "d5b6b018d7292ea0f2c7ff6d91dfea8ceed05f65d6d70f4906c969cc92309d41": "pcb_L5_s00003_twB_resistor_marking_R10",
+    "6800b320102d52b0c31e587deba34781459d6b71a0517cce01ffc2fa9afb0a6d": "pcb_L5_s00003_twB_empty_footprints",
+    "7c5987dd13a2932376c04cf9ba889b03932cb3b80601319b4e19fd806409ecb0": "pcb_L5_s00003_twC_resistor_marking_R10",
+    "97ee40bed90933921d704bdfb763b0d35d25bf6d8223f32dfda57cf7d60db356": "pcb_L5_s00004_defect_list",
+    "86584fcaa9fde2bd9fa42ca8ae5a8014b31ce4a37e43aa0617967e17cdccdd26": "pcb_L5_s00004_polarity_marks",
+    "ea6af1711b4864eef562dba73e42e07fadfaa93b4fed2ded4f66dff3059c353d": "pcb_L5_s00004_resistor_marking_R11",
+    "dadbc2d76a0749f3b24dc456ea16892258f763a5ed734b092889a4e4cecf6232": "pcb_L5_s00004_empty_footprints",
+    "569c68ab78540bda67a3cfdfbd7a98106c4f1485cba350dcfc0ee78a94469ead": "pcb_L5_s00004_twA_defect_list",
+    "29b9a24d6220a921cc4d84fcb6d050bb630c8b29e1289341e868311014ec0351": "pcb_L5_s00004_twA_resistor_marking_R2",
+    "21b673abcc8a77aed35d4f9d75683cac5266afdbc784a1c8822b2cd3c0716372": "pcb_L5_s00004_twB_defect_list",
+    "3311651f106dd1791bd170c773900961270523064631d5324c6d4718ffa5e468": "pcb_L5_s00004_twB_polarity_marks",
+    "48f81739798fb96b9bb4637664ff8ceb60b552389d7c4011813b20909bb9fe80": "pcb_L5_s00004_twB_resistor_marking_R11",
+    "4b2844c2a893c753df2fb92683afb43fe53d62da8687e9bc322b7bc450137e8d": "pcb_L5_s00004_twB_empty_footprints",
+    "10cfca4832a3b902179d7bff3051f518a5a0e877b499cb8616e57be0478c57a5": "pcb_L5_s00004_twC_resistor_marking_R11"
+   },
+   "state": "fetched",
+   "create_reply": {
+    "name": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt",
+    "metadata": {
+     "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+     "model": "models/gemini-3.6-flash",
+     "displayName": "vtf-exam-gemini-3_6-flash",
+     "inputConfig": {
+      "fileName": "files/6xukvpv4z1h2"
+     },
+     "createTime": "2026-12-02T04:58:45.922258760Z",
+     "updateTime": "2026-12-02T04:58:45.922258760Z",
+     "batchStats": {
+      "requestCount": "214",
+      "pendingRequestCount": "214"
+     },
+     "state": "BATCH_STATE_PENDING",
+     "name": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt"
+    }
+   },
+   "checked": "2026-12-02 10:40:10",
+   "answers_ok": 214,
+   "answers_failed": 0,
+   "cost_usd": 0.8
+  }
+ }
+}

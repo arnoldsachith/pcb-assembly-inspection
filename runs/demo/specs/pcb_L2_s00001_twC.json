@@ -1,0 +1,6 @@
+{
+ "twin_of": "pcb_L2_s00001",
+ "kind": "C",
+ "change": "glare over R1",
+ "glare_on": "R1"
+}

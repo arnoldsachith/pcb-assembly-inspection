@@ -1,0 +1,6 @@
+{
+ "twin_of": "pcb_L3_s00001",
+ "kind": "B",
+ "change": "style green_enig -> red_hasl",
+ "style": "red_hasl"
+}

@@ -1,0 +1,30 @@
+{
+ "model": "gemini/gemini-3.1-flash-lite",
+ "status": "ok",
+ "reply": "{\n  \"marks\": [\n    {\n      \"ref\": \"LED1\",\n      \"mark_end\": \"top\"\n    },\n    {\n      \"ref\": \"C1\",\n      \"mark_end\": \"bottom\"\n    },\n    {\n      \"ref\": \"C2\",\n      \"mark_end\": \"bottom\"\n    },\n    {\n      \"ref\": \"C3\",\n      \"mark_end\": \"bottom\"\n    },\n    {\n      \"ref\": \"D1\",\n      \"mark_end\": \"left\"\n    },\n    {\n      \"ref\": \"LED3\",\n      \"mark_end\": \"top\"\n    },\n    {\n      \"ref\": \"LED2\",\n      \"mark_end\": \"left\"\n    }\n  ]\n}",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.1-flash-lite",
+ "usage": {
+  "promptTokenCount": 1307,
+  "candidatesTokenCount": 187,
+  "totalTokenCount": 1494,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 215
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1092
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "cost_usd": 0.000607,
+ "seconds": 1.8,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "with_images": true
+}

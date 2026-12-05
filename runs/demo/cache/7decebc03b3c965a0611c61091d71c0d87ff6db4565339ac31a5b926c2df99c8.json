@@ -1,0 +1,32 @@
+{
+ "status": "ok",
+ "reply": "```json\n{\n  \"empty\": [\"R10\"]\n}\n```",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.8-flash",
+ "usage": {
+  "promptTokenCount": 1237,
+  "candidatesTokenCount": 18,
+  "totalTokenCount": 2753,
+  "promptTokensDetails": [
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1092
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 145
+   }
+  ],
+  "thoughtsTokenCount": 1498,
+  "serviceTier": "SERVICE_TIER_STANDARD"
+ },
+ "cost_usd": 0.003306,
+ "model": "gemini/gemini-3.8-flash",
+ "with_images": true,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "mode": "batch",
+ "batch_job": "batches/q8ih5jst9kf893klyrxa16jbhk8xa9bw56qa"
+}

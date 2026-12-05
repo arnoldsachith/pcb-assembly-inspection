@@ -1,0 +1,32 @@
+{
+ "status": "ok",
+ "reply": "```json\n{\n  \"defects\": [\n    {\n      \"ref\": \"C4\",\n      \"type\": \"missing\"\n    },\n    {\n      \"ref\": \"R8\",\n      \"type\": \"wrong_value\"\n    }\n  ],\n  \"verdict\": \"FAIL\"\n}\n```",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.6-flash",
+ "usage": {
+  "promptTokenCount": 2365,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 4325,
+  "promptTokensDetails": [
+   {
+    "modality": "IMAGE",
+    "tokenCount": 2132
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 233
+   }
+  ],
+  "thoughtsTokenCount": 1885,
+  "serviceTier": "SERVICE_TIER_STANDARD"
+ },
+ "cost_usd": 0.004562,
+ "model": "gemini/gemini-3.6-flash",
+ "with_images": true,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "mode": "batch",
+ "batch_job": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt"
+}

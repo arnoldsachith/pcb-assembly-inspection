@@ -1,0 +1,8 @@
+{
+ "board": "pcb_L4_s00003",
+ "twins": {
+  "A": "fix C2 reversed_polarity",
+  "B": "style green_enig -> red_hasl",
+  "C": "glare over R3"
+ }
+}

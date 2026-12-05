@@ -1,0 +1,30 @@
+{
+ "model": "gemini/gemini-3.1-flash-lite",
+ "status": "ok",
+ "reply": "{\n  \"ref\": \"R11\",\n  \"marking\": \"09A\"\n}",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.1-flash-lite",
+ "usage": {
+  "promptTokenCount": 1217,
+  "candidatesTokenCount": 23,
+  "totalTokenCount": 1240,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 137
+   },
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1080
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "cost_usd": 0.000339,
+ "seconds": 2.1,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "with_images": true
+}

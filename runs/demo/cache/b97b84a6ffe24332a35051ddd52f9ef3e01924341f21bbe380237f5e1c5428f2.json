@@ -1,0 +1,31 @@
+{
+ "status": "ok",
+ "reply": "```json\n{\n  \"marks\": [\n    {\"ref\": \"U1\", \"mark_end\": \"top\"},\n    {\"ref\": \"U2\", \"mark_end\": \"top\"},\n    {\"ref\": \"C1\", \"mark_end\": \"left\"},\n    {\"ref\": \"C3\", \"mark_end\": \"bottom\"},\n    {\"ref\": \"C2\", \"mark_end\": \"right\"},\n    {\"ref\": \"D1\", \"mark_end\": \"top\"},\n    {\"ref\": \"LED1\", \"mark_end\": \"bottom\"},\n    {\"ref\": \"LED2\", \"mark_end\": \"left\"},\n    {\"ref\": \"LED3\", \"mark_end\": \"top\"},\n    {\"ref\": \"LED4\", \"mark_end\": \"right\"},\n    {\"ref\": \"D3\", \"mark_end\": \"left\"},\n    {\"ref\": \"D2\", \"mark_end\": \"bottom\"}\n  ]\n}\n```",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.5-flash-lite",
+ "usage": {
+  "promptTokenCount": 1281,
+  "candidatesTokenCount": 221,
+  "totalTokenCount": 1502,
+  "promptTokensDetails": [
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1066
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 215
+   }
+  ],
+  "serviceTier": "SERVICE_TIER_STANDARD"
+ },
+ "cost_usd": 0.000468,
+ "model": "gemini/gemini-3.5-flash-lite",
+ "with_images": true,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "mode": "batch",
+ "batch_job": "batches/8w00940uswlw10v0v21a0npxtpcdktinyvs5"
+}

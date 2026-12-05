@@ -1,0 +1,32 @@
+{
+ "status": "ok",
+ "reply": "```json\n{\n  \"marks\": [\n    {\"ref\": \"C1\", \"mark_end\": \"bottom\"},\n    {\"ref\": \"C2\", \"mark_end\": \"left\"},\n    {\"ref\": \"D1\", \"mark_end\": \"bottom\"},\n    {\"ref\": \"LED1\", \"mark_end\": \"top\"},\n    {\"ref\": \"D3\", \"mark_end\": \"top\"},\n    {\"ref\": \"D2\", \"mark_end\": \"right\"},\n    {\"ref\": \"C3\", \"mark_end\": \"bottom\"}\n  ]\n}\n```",
+ "finish_reason": "STOP",
+ "model_returned": "gemini-3.8-flash",
+ "usage": {
+  "promptTokenCount": 1295,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 12796,
+  "promptTokensDetails": [
+   {
+    "modality": "IMAGE",
+    "tokenCount": 1080
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 215
+   }
+  ],
+  "thoughtsTokenCount": 11365,
+  "serviceTier": "SERVICE_TIER_STANDARD"
+ },
+ "cost_usd": 0.02205,
+ "model": "gemini/gemini-3.8-flash",
+ "with_images": true,
+ "settings": {
+  "temperature": 0,
+  "max_tokens": 16000
+ },
+ "mode": "batch",
+ "batch_job": "batches/q8ih5jst9kf893klyrxa16jbhk8xa9bw56qa"
+}

@@ -1,0 +1,8 @@
+{
+ "board": "pcb_L2_s00002",
+ "twins": {
+  "A": "fix R6 missing",
+  "B": "style green_enig -> red_hasl",
+  "C": "glare over R2"
+ }
+}

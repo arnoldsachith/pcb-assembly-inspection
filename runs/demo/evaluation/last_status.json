@@ -1,0 +1,28 @@
+{
+ "name": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt",
+ "metadata": {
+  "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+  "model": "models/gemini-3.6-flash",
+  "displayName": "vtf-exam-gemini-3_6-flash",
+  "inputConfig": {
+   "fileName": "files/6xukvpv4z1h2"
+  },
+  "output": {
+   "responsesFile": "files/batch-zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt"
+  },
+  "createTime": "2026-12-02T04:58:45.922258760Z",
+  "endTime": "2026-12-02T05:01:51.869286853Z",
+  "updateTime": "2026-12-02T05:01:51.869286875Z",
+  "batchStats": {
+   "requestCount": "214",
+   "successfulRequestCount": "214"
+  },
+  "state": "BATCH_STATE_SUCCEEDED",
+  "name": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt"
+ },
+ "done": true,
+ "response": {
+  "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatchOutput",
+  "responsesFile": "files/batch-zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt"
+ }
+}

@@ -1,0 +1,11 @@
+Run on 2026-12-02 - Python 3.13.18 - pytest 9.1.1
+test_markings_decode PASSED
+test_board_generates_and_self_scores PASSED
+test_determinism PASSED
+test_scorer_separates_format_from_content PASSED
+test_selftest_catches_everything PASSED
+test_twins_are_built_and_self_score PASSED
+test_practice_with_fake_gemini PASSED
+test_leakcheck_sends_no_pictures PASSED
+test_gemini_batch_submit_and_fetch PASSED
+============================== 9 passed in 8.68s ===============================

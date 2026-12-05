@@ -1,0 +1,258 @@
+{
+  "_about": "PCB assembly domain pack. Everything the factory needs to know about this image family, in one file. The nine stations read this file and call the five functions in plugin.py; they never change.",
+  "name": "pcb_assembly",
+  "version": "0.3.0",
+  "id_prefix": "pcb",
+  "default_style": "green_enig",
+  "px_mm": 22,
+  "intro": "This is a top-view photo-style render of an assembled printed circuit board (PCB).",
+  "fault_types": [
+    "missing",
+    "wrong_value",
+    "reversed_polarity",
+    "solder_bridge",
+    "rotated",
+    "extra_part"
+  ],
+  "decoy_ref": "R99",
+  "levels": {
+    "1": {
+      "n_parts": 12,
+      "n_defects": [
+        1,
+        1
+      ],
+      "types": [
+        "missing",
+        "reversed_polarity"
+      ],
+      "codes": "3digit",
+      "reference": "image",
+      "width": 42
+    },
+    "2": {
+      "n_parts": 18,
+      "n_defects": [
+        1,
+        2
+      ],
+      "types": [
+        "missing",
+        "reversed_polarity",
+        "wrong_value"
+      ],
+      "codes": "3digit",
+      "reference": "image",
+      "width": 50
+    },
+    "3": {
+      "n_parts": 26,
+      "n_defects": [
+        1,
+        3
+      ],
+      "types": [
+        "missing",
+        "reversed_polarity",
+        "wrong_value",
+        "solder_bridge",
+        "rotated"
+      ],
+      "codes": "eia96",
+      "reference": "image",
+      "width": 56
+    },
+    "4": {
+      "n_parts": 34,
+      "n_defects": [
+        0,
+        3
+      ],
+      "types": [
+        "missing",
+        "reversed_polarity",
+        "wrong_value",
+        "solder_bridge",
+        "rotated",
+        "extra_part"
+      ],
+      "codes": "eia96",
+      "reference": "image",
+      "width": 62
+    },
+    "5": {
+      "n_parts": 34,
+      "n_defects": [
+        0,
+        3
+      ],
+      "types": [
+        "missing",
+        "reversed_polarity",
+        "wrong_value",
+        "solder_bridge",
+        "rotated",
+        "extra_part"
+      ],
+      "codes": "eia96",
+      "reference": "text",
+      "width": 62
+    }
+  },
+  "styles": {
+    "green_enig": {
+      "mask": [
+        14,
+        72,
+        42
+      ],
+      "mask_cu": [
+        32,
+        112,
+        62
+      ],
+      "silk": [
+        238,
+        238,
+        230
+      ],
+      "pad": [
+        212,
+        176,
+        92
+      ],
+      "pad_hi": [
+        242,
+        216,
+        148
+      ]
+    },
+    "blue_hasl": {
+      "mask": [
+        16,
+        40,
+        110
+      ],
+      "mask_cu": [
+        34,
+        70,
+        160
+      ],
+      "silk": [
+        240,
+        240,
+        240
+      ],
+      "pad": [
+        188,
+        190,
+        194
+      ],
+      "pad_hi": [
+        232,
+        234,
+        238
+      ]
+    },
+    "red_hasl": {
+      "mask": [
+        120,
+        20,
+        22
+      ],
+      "mask_cu": [
+        160,
+        36,
+        36
+      ],
+      "silk": [
+        242,
+        242,
+        242
+      ],
+      "pad": [
+        188,
+        190,
+        194
+      ],
+      "pad_hi": [
+        232,
+        234,
+        238
+      ]
+    }
+  },
+  "twins": {
+    "A": "fix one fault (or add one to a clean board): the answer must change",
+    "B": "repaint the board in another style: the answer must not change",
+    "C": "glare over a printed code: the answer must become CANNOT_DETERMINE"
+  },
+  "questions": {
+    "defect_list": {
+      "template": "{\n  \"defects\": [\n    {\"ref\": \"<designator printed on the board, e.g. R7>\", \"type\": \"<allowed type>\"}\n  ],\n  \"verdict\": \"<PASS | FAIL | CANNOT_DETERMINE>\"\n}",
+      "enums": {
+        "type": [
+          "missing",
+          "wrong_value",
+          "reversed_polarity",
+          "solder_bridge",
+          "rotated",
+          "extra_part"
+        ],
+        "verdict": [
+          "PASS",
+          "FAIL",
+          "CANNOT_DETERMINE"
+        ]
+      },
+      "rules": [
+        "Allowed defect types: missing, wrong_value, reversed_polarity, solder_bridge, rotated, extra_part.",
+        "Use the designator printed next to the part (for example D1, U1, R7).",
+        "For a solder bridge, give the designator of the chip whose pins are bridged.",
+        "List each defective part once. If there are no defects, return \"defects\": [] and \"verdict\": \"PASS\".",
+        "Any defect means the board FAILS."
+      ],
+      "kind": "defect_list"
+    },
+    "polarity_marks": {
+      "template": "{\n  \"marks\": [\n    {\"ref\": \"<designator>\", \"mark_end\": \"<left | right | top | bottom>\"}\n  ]\n}",
+      "enums": {
+        "mark_end": [
+          "left",
+          "right",
+          "top",
+          "bottom"
+        ]
+      },
+      "rules": [
+        "Include every fitted part that carries a polarity mark: a stripe or band (diodes, tantalum capacitors), a dark arc (round electrolytic capacitors) or a green mark (LEDs).",
+        "mark_end is the end of the part where that mark is, with directions taken from the image as displayed: top = towards the top edge of the image, bottom = towards the bottom edge, left and right likewise.",
+        "List each part once. Do not judge whether the part is mounted correctly; only report where the mark is."
+      ],
+      "kind": "pair_list",
+      "list": "marks",
+      "key": "ref",
+      "value": "mark_end"
+    },
+    "resistor_marking": {
+      "template": "{\n  \"ref\": \"<designator>\",\n  \"marking\": \"<the characters printed on the part, e.g. 472>\"\n}",
+      "enums": {},
+      "rules": [
+        "Copy the characters printed on the part body exactly as they appear; do not convert them to a value. Use \"marking\": \"CANNOT_DETERMINE\" if the marking cannot be read."
+      ],
+      "kind": "text_field",
+      "field": "marking"
+    },
+    "empty_footprints": {
+      "template": "{\n  \"empty\": [\"<designator>\", \"<designator>\"]\n}",
+      "enums": {},
+      "rules": [
+        "A footprint is the set of pads printed for one part, named by the designator next to it.",
+        "List the designator of every footprint that has no part body mounted on its pads, whatever the reason.",
+        "Use the designators printed on the board. If every footprint has a part on it, return \"empty\": []."
+      ],
+      "kind": "ref_list",
+      "list": "empty"
+    }
+  }
+}

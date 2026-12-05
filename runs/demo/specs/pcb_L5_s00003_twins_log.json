@@ -1,0 +1,8 @@
+{
+ "board": "pcb_L5_s00003",
+ "twins": {
+  "A": "add Q3 rotated",
+  "B": "style green_enig -> blue_hasl",
+  "C": "glare over R10"
+ }
+}

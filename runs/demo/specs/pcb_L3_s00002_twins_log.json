@@ -1,0 +1,8 @@
+{
+ "board": "pcb_L3_s00002",
+ "twins": {
+  "A": "fix LED1 reversed_polarity",
+  "B": "skipped: no other colour passed the pixel check",
+  "C": "glare over R2"
+ }
+}

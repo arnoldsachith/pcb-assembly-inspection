@@ -1,0 +1,29 @@
+{
+ "gemini/gemini-3.5-flash-lite": {
+  "job": "batches/8w00940uswlw10v0v21a0npxtpcdktinyvs5",
+  "submitted": "2026-12-02 09:57:32",
+  "n": 214,
+  "state": "fetched",
+  "answers_ok": 214,
+  "answers_failed": 0,
+  "cost_usd": 0.0647
+ },
+ "gemini/gemini-3.8-flash": {
+  "job": "batches/q8ih5jst9kf893klyrxa16jbhk8xa9bw56qa",
+  "submitted": "2026-12-02 10:11:05",
+  "n": 214,
+  "state": "fetched",
+  "answers_ok": 214,
+  "answers_failed": 0,
+  "cost_usd": 1.1802
+ },
+ "gemini/gemini-3.6-flash": {
+  "job": "batches/zdcsxkqn2lqo2006aet2ckpwjtzfay9krfjt",
+  "submitted": "2026-12-02 10:28:53",
+  "n": 214,
+  "state": "fetched",
+  "answers_ok": 214,
+  "answers_failed": 0,
+  "cost_usd": 0.8
+ }
+}
