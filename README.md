@@ -208,4 +208,4 @@ runs/demo/                  the submitted run
 ## Reused components, AI assistance and licence
 
 See `REUSED.md`. The code was written with an AI coding assistant (Claude, Anthropic) and reviewed and run by the
-team; no AI model draws the boards, writes the questions or sets the answers. Code licence: MIT (`LICENSE`).
+team; no AI model draws the boards, writes the questions or sets the answers.
